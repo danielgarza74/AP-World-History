@@ -1,0 +1,2504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web article archive for Unit 3: Civilizations &amp; Encounters during the Third-Wave Era, Chapters 7–12, 600–1500.">
+  <meta name="theme-color" content="#0B4438">
+  <title>Unit 3 Web Article Archive | Civilizations &amp; Encounters during the Third-Wave Era</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Inter:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #0B4438;
+      --forest-mid: #14705D;
+      --forest-light: #0F5647;
+      --coral: #F0654A;
+      --coral-light: #F7A98F;
+      --cream: #EEF7F4;
+      --paper: #FAFDFC;
+      --mint: #FDEEE9;
+      --sage: #C4DBD6;
+      --ink: #06251F;
+      --muted: #405F58;
+      --shadow: 0 16px 38px rgba(7, 41, 34, .13);
+      --heading: 'Cinzel', Georgia, serif;
+      --body: 'Cormorant Garamond', Georgia, serif;
+      --ui: Inter, Arial, sans-serif;
+      --coral-text: #14705D;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 19px;
+      line-height: 1.6;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 92% 5%, rgba(240, 101, 74, .11), transparent 24rem),
+        linear-gradient(145deg, rgba(255,255,255,.5), transparent 48%);
+      pointer-events: none;
+    }
+    a { color: inherit; }
+    button, input { font: inherit; }
+    :focus-visible { outline: 3px solid var(--coral-light); outline-offset: 3px; }
+    .skip-link {
+      position: fixed;
+      top: -5rem;
+      left: 1rem;
+      z-index: 1000;
+      padding: .65rem 1rem;
+      background: var(--paper);
+      color: var(--forest);
+      font: 700 .75rem var(--ui);
+    }
+    .skip-link:focus { top: 1rem; }
+
+    .archive-hero {
+      position: relative;
+      min-height: 470px;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      padding: 5rem clamp(1.5rem, 7vw, 7rem) 4.5rem;
+      border-bottom: 7px solid var(--coral);
+      background:
+        linear-gradient(115deg, rgba(0,0,0,.13), transparent 60%),
+        var(--forest);
+      color: var(--paper);
+      isolation: isolate;
+    }
+    .archive-hero::after {
+      content: '';
+      position: absolute;
+      inset: 1.2rem;
+      z-index: -1;
+      border: 1px solid rgba(247, 169, 143,.27);
+      pointer-events: none;
+    }
+    .hero-watermark {
+      position: absolute;
+      right: clamp(1rem, 7vw, 7rem);
+      top: -5rem;
+      z-index: -1;
+      color: rgba(255,255,255,.045);
+      font: 700 clamp(22rem, 40vw, 40rem)/1 var(--heading);
+      user-select: none;
+    }
+    .hero-content { max-width: 1040px; text-align: center; }
+    .hero-eyebrow {
+      margin: 0 0 1rem;
+      color: var(--coral-light);
+      font: 700 .72rem/1.4 var(--heading);
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .archive-hero h1 {
+      max-width: 900px;
+      margin: 0 auto;
+      color: var(--paper);
+      font: 700 clamp(2.3rem, 5.5vw, 5.2rem)/1.08 var(--heading);
+      letter-spacing: .03em;
+      text-wrap: balance;
+    }
+    .hero-subtitle {
+      max-width: 760px;
+      margin: 1.35rem auto 0;
+      color: rgba(250, 253, 252,.88);
+      font: italic 600 clamp(1.15rem, 2vw, 1.45rem)/1.5 var(--body);
+      text-wrap: balance;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .65rem 1.35rem;
+      margin-top: 2.1rem;
+      color: var(--coral-light);
+      font: 700 .65rem/1.4 var(--heading);
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .hero-meta span + span::before { content: '◆'; margin-right: 1.35rem; font-size: .45rem; vertical-align: middle; }
+
+    .chapter-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid var(--sage);
+      background: rgba(250, 253, 252,.96);
+      box-shadow: 0 8px 22px rgba(7, 41, 34,.08);
+      backdrop-filter: blur(12px);
+    }
+    .chapter-nav-inner {
+      width: min(1180px, calc(100% - 2rem));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 66px;
+    }
+    .archive-mark {
+      flex: 0 0 auto;
+      color: var(--forest);
+      font: 700 .7rem var(--heading);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .chapter-links { display: flex; align-items: stretch; align-self: stretch; }
+    .chapter-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      padding: 0 1rem;
+      border-bottom: 3px solid transparent;
+      color: var(--forest);
+      font: 700 .67rem var(--ui);
+      letter-spacing: .04em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .chapter-links a span { color: var(--coral-text); font-family: var(--heading); }
+    .chapter-links a:hover { border-bottom-color: var(--coral); background: var(--mint); }
+
+    main { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; padding: 3.5rem 0 5rem; }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .intro-card,
+    .citation-card {
+      position: relative;
+      padding: 2.25rem 2.35rem;
+      border: 1px solid var(--coral);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+    .intro-card::after,
+    .citation-card::after {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(240, 101, 74,.17);
+      pointer-events: none;
+    }
+    .eyebrow {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 .5rem;
+      color: var(--coral-text);
+      font: 800 .65rem var(--ui);
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .intro-card h2,
+    .citation-card h2 {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 1rem;
+      color: var(--forest);
+      font: 700 clamp(1.5rem, 2.6vw, 2.15rem)/1.2 var(--heading);
+    }
+    .intro-card p,
+    .citation-card p { position: relative; z-index: 1; margin: 0; }
+    .citation-card { background: var(--mint); }
+    .citation-card p + p { margin-top: .85rem; }
+
+    .catalog-tools {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      margin: 2.5rem 0 3.2rem;
+      padding: 1.25rem 1.35rem;
+      border: 1px solid var(--sage);
+      background: rgba(250, 253, 252,.82);
+    }
+    .search-wrap { position: relative; }
+    .search-wrap svg {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      width: 19px;
+      transform: translateY(-50%);
+      color: var(--forest-mid);
+      pointer-events: none;
+    }
+    .source-search {
+      width: 100%;
+      padding: .9rem 1rem .9rem 3rem;
+      border: 1px solid var(--sage);
+      background: white;
+      color: var(--ink);
+      font: 600 .85rem var(--ui);
+    }
+    .source-search:focus { border-color: var(--coral); outline: 2px solid rgba(240, 101, 74,.15); }
+    .result-count {
+      min-width: 9rem;
+      margin: 0;
+      color: var(--muted);
+      font: 700 .68rem var(--ui);
+      letter-spacing: .07em;
+      text-align: right;
+      text-transform: uppercase;
+    }
+
+    .chapter-section { margin-top: 4rem; scroll-margin-top: 88px; }
+    .chapter-heading {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 5rem 1fr auto;
+      gap: 1.2rem;
+      align-items: center;
+      min-height: 150px;
+      padding: 1.7rem 2rem;
+      border-top: 5px solid var(--coral);
+      background: var(--forest);
+      color: white;
+    }
+    .chapter-heading::after {
+      content: '';
+      position: absolute;
+      right: -4rem;
+      bottom: -8rem;
+      width: 18rem;
+      height: 18rem;
+      border: 1px solid rgba(247, 169, 143,.22);
+      border-radius: 50%;
+    }
+    .chapter-number {
+      color: rgba(255,255,255,.13);
+      font: 700 5rem/1 var(--heading);
+      text-align: center;
+    }
+    .chapter-heading p { margin: 0 0 .35rem; color: var(--coral-light); font: 700 .67rem var(--ui); letter-spacing: .14em; text-transform: uppercase; }
+    .chapter-heading h2 { margin: 0; color: white; font: 700 clamp(1.35rem, 3vw, 2.25rem)/1.18 var(--heading); text-wrap: balance; }
+    .chapter-count {
+      position: relative;
+      z-index: 1;
+      padding: .5rem .7rem;
+      border: 1px solid rgba(247, 169, 143,.48);
+      color: var(--coral-light);
+      font: 700 .65rem var(--ui);
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    .source-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .75rem;
+      padding-top: 1rem;
+    }
+    .source-card {
+      display: grid;
+      grid-template-columns: 3.8rem 1fr 1.2rem;
+      gap: .85rem;
+      align-items: start;
+      min-height: 122px;
+      padding: 1.2rem 1.15rem;
+      border: 1px solid var(--sage);
+      background: var(--paper);
+      color: var(--ink);
+      text-decoration: none;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .source-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--coral);
+      box-shadow: 0 10px 24px rgba(7, 41, 34,.11);
+    }
+    .source-card[hidden] { display: none; }
+    .source-code {
+      padding-top: .12rem;
+      color: var(--coral-text);
+      font: 700 .74rem var(--heading);
+      letter-spacing: .025em;
+    }
+    .source-copy { display: flex; min-width: 0; flex-direction: column; }
+    .source-copy strong { color: var(--forest); font: 700 .83rem/1.42 var(--ui); }
+    .source-copy > span { margin-top: .35rem; color: var(--muted); font: italic 1rem/1.4 var(--body); }
+    .source-arrow { color: var(--coral-text); font-size: 1rem; transition: transform .2s ease; }
+    .source-card:hover .source-arrow { transform: translate(2px, -2px); }
+    .chapter-empty { margin: 1rem 0 0; padding: 1.4rem; border: 1px dashed var(--sage); color: var(--muted); text-align: center; }
+    .no-results {
+      margin: 3rem 0;
+      padding: 2rem;
+      border: 1px solid var(--coral-light);
+      background: #FDEAE3;
+      color: var(--forest);
+      text-align: center;
+    }
+    .page-footer {
+      margin-top: 5rem;
+      padding: 1.4rem 0 0;
+      border-top: 1px solid var(--coral);
+      color: var(--muted);
+      font: 700 .63rem var(--ui);
+      letter-spacing: .11em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    .back-top {
+      display: inline-block;
+      margin-bottom: 1rem;
+      color: var(--forest-mid);
+      text-decoration: none;
+    }
+
+    @media (max-width: 900px) {
+      .archive-hero { min-height: 410px; }
+      .archive-mark { display: none; }
+      .chapter-nav-inner { justify-content: center; }
+      .chapter-links { overflow-x: auto; }
+      .intro-grid { grid-template-columns: 1fr; }
+      .source-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 620px) {
+      body { font-size: 18px; }
+      .archive-hero { min-height: 380px; padding: 4rem 1.2rem 3.6rem; }
+      .archive-hero::after { inset: .7rem; }
+      .hero-meta { flex-direction: column; gap: .35rem; }
+      .hero-meta span + span::before { content: ''; margin: 0; }
+      .chapter-nav-inner { width: 100%; }
+      .chapter-links { width: 100%; justify-content: space-around; }
+      .chapter-links a { flex: 1; justify-content: center; padding: 0 .5rem; white-space: nowrap; }
+      .chapter-links a .link-title { display: none; }
+      main { width: min(100% - 1.2rem, 1180px); padding-top: 2rem; }
+      .intro-card, .citation-card { padding: 1.7rem 1.35rem; }
+      .catalog-tools { grid-template-columns: 1fr; }
+      .result-count { min-width: 0; text-align: left; }
+      .chapter-section { scroll-margin-top: 74px; }
+      .chapter-heading { grid-template-columns: 3rem 1fr; min-height: 130px; padding: 1.35rem 1.1rem; }
+      .chapter-number { font-size: 3.5rem; }
+      .chapter-count { grid-column: 2; justify-self: start; }
+      .source-card { grid-template-columns: 3.2rem 1fr 1rem; min-height: 0; padding: 1rem .85rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+    @media print {
+      body { background: white; font-size: 10pt; }
+      .chapter-nav, .catalog-tools, .back-top { display: none !important; }
+      .archive-hero { min-height: 0; padding: .7in; print-color-adjust: exact; }
+      main { width: auto; padding: .35in; }
+      .intro-card, .citation-card, .source-card { box-shadow: none; }
+      .source-grid { grid-template-columns: 1fr 1fr; }
+      .source-card { min-height: 0; break-inside: avoid; }
+      .chapter-section { break-before: page; }
+    }
+    .intro-card p + p { margin-top: .85rem; }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to source catalog</a>
+
+  <header class="archive-hero">
+    <div class="hero-watermark" aria-hidden="true">W</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Ways of the World · Chapters 7–12</p>
+      <h1>Web Article Archive</h1>
+      <p class="hero-subtitle">Shorter writing by historians and scholarly institutions on the Silk Roads, the Indian Ocean, and the Sahara; Tang and Song China and its neighbors; the worlds of Islam and Christendom; the Mongols; and the fifteenth century, with links to every full article.</p>
+      <div class="hero-meta">
+        <span>Unit 3 · Civilizations &amp; Encounters during the Third-Wave Era</span>
+        <span>Chapters 7–12</span>
+        <span>600–1500</span>
+        <span>213 articles</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <div class="chapter-nav-inner">
+      <span class="archive-mark">Web Articles</span>
+      <div class="chapter-links"><a href="#chapter-7"><span>7</span><span class="link-title">Commerce and Culture</span></a><a href="#chapter-8"><span>8</span><span class="link-title">China and the World: East Asian Connections</span></a><a href="#chapter-9"><span>9</span><span class="link-title">The Worlds of Islam: Afro-Eurasian Connections</span></a><a href="#chapter-10"><span>10</span><span class="link-title">The Worlds of Christendom: Contraction, Expansion, and Division</span></a><a href="#chapter-11"><span>11</span><span class="link-title">Pastoral Peoples on the Global Stage: The Mongol Moment</span></a><a href="#chapter-12"><span>12</span><span class="link-title">The Worlds of the Fifteenth Century</span></a></div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="intro-grid" aria-label="Reader guidance">
+      <article class="intro-card">
+        <p class="eyebrow">Reading the excerpts</p>
+        <h2>Read the article in its own words.</h2>
+        <p>Each excerpt reproduces complete published paragraphs, normally 600–1,200 words; a shorter article is reproduced in full. A bracketed notice marks a move between separate parts of an article, and no bridging language has been added.</p>
+        <p>The panel at the top of each article lists every essay prompt it serves and whether it supports, qualifies, challenges, or counters that line of argument.</p>
+      </article>
+      <article class="citation-card">
+        <p class="eyebrow">Citing these readings</p>
+        <h2>Cite the web article.</h2>
+        <p>Use the full footnote citation the first time you cite an article and the shortened form afterward. Cite the web article, not a reader page number, and include only works you actually use in your bibliography.</p>
+        <p>Web pages can move or change. Keep the access date shown in the citation, and use this excerpt if a live page later becomes unavailable.</p>
+      </article>
+    </section>
+
+    <section class="catalog-tools" aria-label="Search the source catalog">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <label class="skip-link" for="source-search">Search web articles</label>
+        <input id="source-search" class="source-search" type="search" autocomplete="off" placeholder="Search by article, author, website, or code…">
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite">213 articles</p>
+    </section>
+
+    <p id="no-results" class="no-results" hidden>No web articles match that search. Try a shorter title, author surname, date, or source code.</p>
+
+      <section class="chapter-section" id="chapter-7" data-chapter-section aria-labelledby="chapter-7-title">
+        <header class="chapter-heading">
+          <div class="chapter-number" aria-hidden="true">7</div>
+          <div>
+            <p>Chapter 7 · 600–1450</p>
+            <h2 id="chapter-7-title">Commerce and Culture</h2>
+          </div>
+          <span class="chapter-count">32 articles</span>
+        </header>
+        <div class="source-grid">
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.01_Episode_81_Trans_Pacific_Silver.html" data-source-card data-search="w7.1 episode 81: the trans-pacific silver trade and early modern globalization ashleigh dean and kristie patricia flannery · 15 minute history">
+              <span class="source-code">W7.1</span>
+              <span class="source-copy">
+                <strong>Episode 81: The Trans-Pacific Silver Trade and Early Modern Globalization</strong>
+                <span>Ashleigh Dean and Kristie Patricia Flannery · 15 Minute History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.02_Mapungubwe_Ca_10501270.html" data-source-card data-search="w7.2 mapungubwe (ca. 1050–1270) alice apley · heilbrunn timeline of art history">
+              <span class="source-code">W7.2</span>
+              <span class="source-copy">
+                <strong>Mapungubwe (ca. 1050–1270)</strong>
+                <span>Alice Apley · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.03_Shipwrecked_Tang_Treasures_Monsoon_Winds.html" data-source-card data-search="w7.3 shipwrecked: tang treasures and monsoon winds arthur m. sackler gallery, smithsonian institution; national heritage board, singapore; singapore tourism board · smithsonian national museum of asian art">
+              <span class="source-code">W7.3</span>
+              <span class="source-copy">
+                <strong>Shipwrecked: Tang Treasures and Monsoon Winds</strong>
+                <span>Arthur M. Sackler Gallery, Smithsonian Institution; National Heritage Board, Singapore; Singapore Tourism Board · Smithsonian National Museum of Asian Art</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.04_Plague_Depopulation_Irrigation_Decay_Medieval.html" data-source-card data-search="w7.4 plague depopulation and irrigation decay in medieval egypt stuart borsch · the medieval globe">
+              <span class="source-code">W7.4</span>
+              <span class="source-copy">
+                <strong>Plague Depopulation and Irrigation Decay in Medieval Egypt</strong>
+                <span>Stuart Borsch · The Medieval Globe</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.05_Entwined_African_Asian_Genetic_Roots.html" data-source-card data-search="w7.5 entwined african and asian genetic roots of medieval peoples of the swahili coast esther s. brielle, jeffrey fleisher, stephanie wynne-jones, kendra sirak, et al., david reich, and chapurukha m. kusimba · nature">
+              <span class="source-code">W7.5</span>
+              <span class="source-copy">
+                <strong>Entwined African and Asian genetic roots of medieval peoples of the Swahili coast</strong>
+                <span>Esther S. Brielle, Jeffrey Fleisher, Stephanie Wynne-Jones, Kendra Sirak, et al., David Reich, and Chapurukha M. Kusimba · Nature</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.06_Longest_Hajj_Journeys_Ibn_Battuta.html" data-source-card data-search="w7.6 the longest hajj: the journeys of ibn battuta - intro douglas bullis · aramcoworld">
+              <span class="source-code">W7.6</span>
+              <span class="source-copy">
+                <strong>The Longest Hajj: The Journeys of Ibn Battuta - Intro</strong>
+                <span>Douglas Bullis · AramcoWorld</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.07_Its_Not_Just_About_Money.html" data-source-card data-search="w7.7 it&#x27;s not just about the money: a reappraisal of medieval english agricultural wages jordan claridge · lse research for the world">
+              <span class="source-code">W7.7</span>
+              <span class="source-copy">
+                <strong>It's not just about the money: a reappraisal of Medieval English agricultural wages</strong>
+                <span>Jordan Claridge · LSE Research for the World</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.08_Janet_Abu_Lughod_World_System.html" data-source-card data-search="w7.8 janet abu-lughod and the world system: the history of world system development and the development of world system history barry k. gills, saskia sassen, and immanuel wallerstein · journal of world-systems research">
+              <span class="source-code">W7.8</span>
+              <span class="source-copy">
+                <strong>Janet Abu-Lughod and the World System: The History of World System Development and the Development of World System History</strong>
+                <span>Barry K. Gills, Saskia Sassen, and Immanuel Wallerstein · Journal of World-Systems Research</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.09_When_Dollar_Spoke_Spanish.html" data-source-card data-search="w7.9 when the dollar spoke spanish peter gordon and juan josé morales · asiaglobal online">
+              <span class="source-code">W7.9</span>
+              <span class="source-copy">
+                <strong>When the Dollar Spoke Spanish</strong>
+                <span>Peter Gordon and Juan José Morales · AsiaGlobal Online</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.10_Facts_About_Silk_Road.html" data-source-card data-search="w7.10 facts about the silk road valerie hansen · oupblog">
+              <span class="source-code">W7.10</span>
+              <span class="source-copy">
+                <strong>Facts about the Silk Road</strong>
+                <span>Valerie Hansen · OUPblog</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.11_When_Globalization_Really_Began.html" data-source-card data-search="w7.11 when globalization really began valerie hansen · yaleglobal online">
+              <span class="source-code">W7.11</span>
+              <span class="source-copy">
+                <strong>When Globalization Really Began</strong>
+                <span>Valerie Hansen · YaleGlobal Online</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.12_Book_Extract_Historian_Sheds_New.html" data-source-card data-search="w7.12 book extract: historian sheds new light on marco polo&#x27;s china travels, which have often been doubted christopher harding · south china morning post (post magazine)">
+              <span class="source-code">W7.12</span>
+              <span class="source-copy">
+                <strong>Book extract: historian sheds new light on Marco Polo's China travels, which have often been doubted</strong>
+                <span>Christopher Harding · South China Morning Post (Post Magazine)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.13_How_Black_Death_Made_Life.html" data-source-card data-search="w7.13 how the black death made life better christine r. johnson · center for the humanities, washington university in st. louis">
+              <span class="source-code">W7.13</span>
+              <span class="source-copy">
+                <strong>How the Black Death made life better</strong>
+                <span>Christine R. Johnson · Center for the Humanities, Washington University in St. Louis</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.14_Empires_Western_Sudan_Mali_Empire.html" data-source-card data-search="w7.14 the empires of the western sudan: mali empire metropolitan museum of art · heilbrunn timeline of art history">
+              <span class="source-code">W7.14</span>
+              <span class="source-copy">
+                <strong>The Empires of the Western Sudan: Mali Empire</strong>
+                <span>Metropolitan Museum of Art · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.15_Great_Zimbabwe_11th15th_Century.html" data-source-card data-search="w7.15 great zimbabwe (11th–15th century) metropolitan museum of art, department of arts of africa, oceania, and the americas · heilbrunn timeline of art history">
+              <span class="source-code">W7.15</span>
+              <span class="source-copy">
+                <strong>Great Zimbabwe (11th–15th Century)</strong>
+                <span>Metropolitan Museum of Art, Department of Arts of Africa, Oceania, and the Americas · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.16_Empires_Western_Sudan_Ghana_Empire.html" data-source-card data-search="w7.16 the empires of the western sudan: ghana empire metropolitan museum of art, department of the arts of africa, oceania, and the americas · heilbrunn timeline of art history">
+              <span class="source-code">W7.16</span>
+              <span class="source-copy">
+                <strong>The Empires of the Western Sudan: Ghana Empire</strong>
+                <span>Metropolitan Museum of Art, Department of the Arts of Africa, Oceania, and the Americas · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.17_Pre_Columbian_Chocolate_Discovered_Chaco.html" data-source-card data-search="w7.17 pre-columbian chocolate discovered at chaco national park service, chaco culture national historical park · chaco culture national historical park (nps)">
+              <span class="source-code">W7.17</span>
+              <span class="source-copy">
+                <strong>Pre-Columbian Chocolate Discovered at Chaco</strong>
+                <span>National Park Service, Chaco Culture National Historical Park · Chaco Culture National Historical Park (NPS)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.18_Marco_Polos_Book_China_Omits.html" data-source-card data-search="w7.18 marco polo&#x27;s book on china omits tea, chopsticks, bound feet – even the great wall. why does his myth endure, 25 years after author sowed doubt the &#x27;great explorer&#x27; travelled east – or ever existed? peter neville-hadley · south china morning post">
+              <span class="source-code">W7.18</span>
+              <span class="source-copy">
+                <strong>Marco Polo's book on China omits tea, chopsticks, bound feet – even the Great Wall. Why does his myth endure, 25 years after author sowed doubt the 'great explorer' travelled east – or ever existed?</strong>
+                <span>Peter Neville-Hadley · South China Morning Post</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.19_When_Did_Globalization_Begin.html" data-source-card data-search="w7.19 when did globalization begin? kevin h. o&#x27;rourke and jeffrey g. williamson · nber working paper series">
+              <span class="source-code">W7.19</span>
+              <span class="source-copy">
+                <strong>When Did Globalization Begin?</strong>
+                <span>Kevin H. O'Rourke and Jeffrey G. Williamson · NBER Working Paper Series</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.20_Stone_Towns_Swahili_Coast.html" data-source-card data-search="w7.20 stone towns of the swahili coast samir s. patel · archaeology">
+              <span class="source-code">W7.20</span>
+              <span class="source-copy">
+                <strong>Stone Towns of the Swahili Coast</strong>
+                <span>Samir S. Patel · Archaeology</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.21_Globalizing_Cosmologies.html" data-source-card data-search="w7.21 globalizing cosmologies caroline dodds pennock and amanda power · past &amp; present">
+              <span class="source-code">W7.21</span>
+              <span class="source-copy">
+                <strong>Globalizing Cosmologies</strong>
+                <span>Caroline Dodds Pennock and Amanda Power · Past &amp; Present</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.22_Cahokia_Question_Small_State_Jumbo.html" data-source-card data-search="w7.22 the cahokia question: small state or jumbo chiefdom? santa fe institute · santa fe institute news">
+              <span class="source-code">W7.22</span>
+              <span class="source-copy">
+                <strong>The Cahokia question: Small state or jumbo chiefdom?</strong>
+                <span>Santa Fe Institute · Santa Fe Institute News</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.23_Debate_Swahili_Historiography_Arab_Vs.html" data-source-card data-search="w7.23 the debate: swahili historiography: &#x27;arab vs african&#x27; kevin shillington · history of africa, 4th ed., student zone">
+              <span class="source-code">W7.23</span>
+              <span class="source-copy">
+                <strong>The Debate: Swahili Historiography: 'Arab vs African'</strong>
+                <span>Kevin Shillington · History of Africa, 4th ed., Student Zone</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.24_River_Rises_Cahokias_Emergence_Decline.html" data-source-card data-search="w7.24 as the river rises: cahokia&#x27;s emergence and decline linked to mississippi river flooding kelly april tyrrell · department of anthropology, university of wisconsin–madison">
+              <span class="source-code">W7.24</span>
+              <span class="source-copy">
+                <strong>As the river rises: Cahokia's emergence and decline linked to Mississippi River flooding</strong>
+                <span>Kelly April Tyrrell · Department of Anthropology, University of Wisconsin–Madison</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.25_Marco_Polo_Was_Not_Swindler.html" data-source-card data-search="w7.25 marco polo was not a swindler – he really did go to china university of tübingen, press office · university of tübingen">
+              <span class="source-code">W7.25</span>
+              <span class="source-copy">
+                <strong>Marco Polo was not a swindler – he really did go to China</strong>
+                <span>University of Tübingen, Press Office · University of Tübingen</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.26_Ancient_DNA_Reveals_African_Asian.html" data-source-card data-search="w7.26 ancient dna reveals african and asian ancestry of medieval swahili people university of york, news and events · university of york news">
+              <span class="source-code">W7.26</span>
+              <span class="source-copy">
+                <strong>Ancient DNA reveals African and Asian ancestry of medieval Swahili people</strong>
+                <span>University of York, News and events · University of York News</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.27_Cruel_Windfall_How_Wars_Plagues.html" data-source-card data-search="w7.27 cruel windfall: how wars, plagues, and urban disease propelled europe&#x27;s rise to riches hans-joachim voth and nico voigtländer · voxeu">
+              <span class="source-code">W7.27</span>
+              <span class="source-copy">
+                <strong>Cruel windfall: How wars, plagues, and urban disease propelled Europe's rise to riches</strong>
+                <span>Hans-Joachim Voth and Nico Voigtländer · VoxEU</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.28_Richthofens_Silk_Roads_Toward_Archaeology.html" data-source-card data-search="w7.28 richthofen&#x27;s &quot;silk roads&quot;: toward the archaeology of a concept daniel c. waugh · daniel c. waugh faculty page, university of washington">
+              <span class="source-code">W7.28</span>
+              <span class="source-copy">
+                <strong>Richthofen's "Silk Roads": Toward the Archaeology of a Concept</strong>
+                <span>Daniel C. Waugh · Daniel C. Waugh faculty page, University of Washington</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.29_Silk_Roads_History.html" data-source-card data-search="w7.29 the silk roads in history daniel c. waugh · expedition">
+              <span class="source-code">W7.29</span>
+              <span class="source-copy">
+                <strong>The Silk Roads in History</strong>
+                <span>Daniel C. Waugh · Expedition</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.30_Inventing_Silk_Roads.html" data-source-card data-search="w7.30 inventing silk roads matthew wills · jstor daily">
+              <span class="source-code">W7.30</span>
+              <span class="source-copy">
+                <strong>Inventing Silk Roads</strong>
+                <span>Matthew Wills · JSTOR Daily</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.31_Economic_Imaginaries_Global_Middle_Ages.html" data-source-card data-search="w7.31 economic imaginaries of the global middle ages simon yarrow · past &amp; present">
+              <span class="source-code">W7.31</span>
+              <span class="source-copy">
+                <strong>Economic Imaginaries of the Global Middle Ages</strong>
+                <span>Simon Yarrow · Past &amp; Present</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W7.32_Revealing_Greater_Cahokia_Details_Research.html" data-source-card data-search="w7.32 &#x27;revealing greater cahokia&#x27; details research on ancient north american metropolis diana yates · illinois news bureau">
+              <span class="source-code">W7.32</span>
+              <span class="source-copy">
+                <strong>'Revealing Greater Cahokia' details research on ancient North American metropolis</strong>
+                <span>Diana Yates · Illinois News Bureau</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+    </div>
+        <p class="chapter-empty" hidden>No articles in this chapter match your search.</p>
+      </section>
+
+      <section class="chapter-section" id="chapter-8" data-chapter-section aria-labelledby="chapter-8-title">
+        <header class="chapter-heading">
+          <div class="chapter-number" aria-hidden="true">8</div>
+          <div>
+            <p>Chapter 8 · 600–1300</p>
+            <h2 id="chapter-8-title">China and the World: East Asian Connections</h2>
+          </div>
+          <span class="chapter-count">23 articles</span>
+        </header>
+        <div class="source-grid">
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.01_Neo_Confucianism_Family.html" data-source-card data-search="w8.1 &quot;neo-confucianism&quot; &amp; family asia for educators, columbia university · song dynasty china (asia for educators)">
+              <span class="source-code">W8.1</span>
+              <span class="source-copy">
+                <strong>"Neo-Confucianism" &amp; Family</strong>
+                <span>Asia for Educators, Columbia University · Song Dynasty China (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.02_Commercialization.html" data-source-card data-search="w8.2 commercialization asia for educators, columbia university · song dynasty china (asia for educators)">
+              <span class="source-code">W8.2</span>
+              <span class="source-copy">
+                <strong>Commercialization</strong>
+                <span>Asia for Educators, Columbia University · Song Dynasty China (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.03_Gunpowder.html" data-source-card data-search="w8.3 gunpowder asia for educators, columbia university · song dynasty china (asia for educators)">
+              <span class="source-code">W8.3</span>
+              <span class="source-copy">
+                <strong>Gunpowder</strong>
+                <span>Asia for Educators, Columbia University · Song Dynasty China (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.04_Northern_Rivals_Liao_Jin_Xi.html" data-source-card data-search="w8.4 northern rivals: liao, jin, xi xia, and the mongols asia for educators, columbia university · song dynasty china (asia for educators)">
+              <span class="source-code">W8.4</span>
+              <span class="source-copy">
+                <strong>Northern Rivals: Liao, Jin, Xi Xia, and the Mongols</strong>
+                <span>Asia for Educators, Columbia University · Song Dynasty China (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.05_Population_Boom.html" data-source-card data-search="w8.5 population boom asia for educators, columbia university · song dynasty china (asia for educators)">
+              <span class="source-code">W8.5</span>
+              <span class="source-copy">
+                <strong>Population Boom</strong>
+                <span>Asia for Educators, Columbia University · Song Dynasty China (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.06_Scholar_Officials_Examination_System.html" data-source-card data-search="w8.6 scholar-officials and the examination system asia for educators, columbia university · song dynasty china (asia for educators)">
+              <span class="source-code">W8.6</span>
+              <span class="source-copy">
+                <strong>Scholar-Officials and the Examination System</strong>
+                <span>Asia for Educators, Columbia University · Song Dynasty China (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.07_Excerpt_Chapter_One_Bound_Feet.html" data-source-card data-search="w8.7 excerpt from chapter one for bound feet, young hands laurel bossen and hill gates · stanford university press">
+              <span class="source-code">W8.7</span>
+              <span class="source-copy">
+                <strong>Excerpt from Chapter One for Bound Feet, Young Hands</strong>
+                <span>Laurel Bossen and Hill Gates · Stanford University Press</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.08_Internationalism_Tang_Dynasty_618907.html" data-source-card data-search="w8.8 internationalism in the tang dynasty (618–907) heather colburn clydesdale · heilbrunn timeline of art history">
+              <span class="source-code">W8.8</span>
+              <span class="source-copy">
+                <strong>Internationalism in the Tang Dynasty (618–907)</strong>
+                <span>Heather Colburn Clydesdale · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.09_Korean_Buddhist_Sculpture_5th9th_Century.html" data-source-card data-search="w8.9 korean buddhist sculpture (5th–9th century) soyoung lee · heilbrunn timeline of art history">
+              <span class="source-code">W8.9</span>
+              <span class="source-copy">
+                <strong>Korean Buddhist Sculpture (5th–9th Century)</strong>
+                <span>Soyoung Lee · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.10_Women_Traditional_China.html" data-source-card data-search="w8.10 women in traditional china patricia ebrey · asia society: center for global education">
+              <span class="source-code">W8.10</span>
+              <span class="source-copy">
+                <strong>Women in Traditional China</strong>
+                <span>Patricia Ebrey · Asia Society: Center for Global Education</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.11_Why_Footbinding_Persisted_China_Millennium.html" data-source-card data-search="w8.11 why footbinding persisted in china for a millennium amanda foreman · smithsonian magazine">
+              <span class="source-code">W8.11</span>
+              <span class="source-copy">
+                <strong>Why Footbinding Persisted in China for a Millennium</strong>
+                <span>Amanda Foreman · Smithsonian Magazine</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.12_Buddhism_China.html" data-source-card data-search="w8.12 buddhism in china geoff foy · asia society: center for global education">
+              <span class="source-code">W8.12</span>
+              <span class="source-copy">
+                <strong>Buddhism in China</strong>
+                <span>Geoff Foy · Asia Society: Center for Global Education</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.13_Regional_Variation_GDP_Per_Head.html" data-source-card data-search="w8.13 regional variation of gdp per head within china, 1080-1850: implications for the great divergence debate hanhui guan and stephen broadberry · voxeu">
+              <span class="source-code">W8.13</span>
+              <span class="source-copy">
+                <strong>Regional variation of GDP per head within China, 1080-1850: Implications for the Great Divergence debate</strong>
+                <span>Hanhui Guan and Stephen Broadberry · VoxEU</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.14_Transmission_Buddhism.html" data-source-card data-search="w8.14 transmission of buddhism international dunhuang programme, british library · international dunhuang programme">
+              <span class="source-code">W8.14</span>
+              <span class="source-copy">
+                <strong>Transmission of Buddhism</strong>
+                <span>International Dunhuang Programme, British Library · International Dunhuang Programme</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.15_East_Asian_International_Relations_Peaceful.html" data-source-card data-search="w8.15 east asian international relations: peaceful and stable for centuries david c. kang · education about asia">
+              <span class="source-code">W8.15</span>
+              <span class="source-copy">
+                <strong>East Asian International Relations: Peaceful and Stable for Centuries</strong>
+                <span>David C. Kang · Education About Asia</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.16_Military_Institutions_Defining_Feature_Song.html" data-source-card data-search="w8.16 military institutions as a defining feature of the song dynasty peter lorge · journal of chinese history">
+              <span class="source-code">W8.16</span>
+              <span class="source-copy">
+                <strong>Military Institutions as a Defining Feature of the Song Dynasty</strong>
+                <span>Peter Lorge · Journal of Chinese History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.17_Heian_Period_7941185.html" data-source-card data-search="w8.17 heian period (794–1185) metropolitan museum of art, department of asian art · heilbrunn timeline of art history">
+              <span class="source-code">W8.17</span>
+              <span class="source-copy">
+                <strong>Heian Period (794–1185)</strong>
+                <span>Metropolitan Museum of Art, Department of Asian Art · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.18_Northern_Song_Dynasty_9601127.html" data-source-card data-search="w8.18 northern song dynasty (960–1127) metropolitan museum of art, department of asian art · heilbrunn timeline of art history">
+              <span class="source-code">W8.18</span>
+              <span class="source-copy">
+                <strong>Northern Song Dynasty (960–1127)</strong>
+                <span>Metropolitan Museum of Art, Department of Asian Art · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.19_Why_Do_Belief_Systems_Spread.html" data-source-card data-search="w8.19 why do belief systems spread? how china made buddhism its own bridgette byrd o&#x27;connor · oer project">
+              <span class="source-code">W8.19</span>
+              <span class="source-copy">
+                <strong>Why Do Belief Systems Spread? How China Made Buddhism Its Own</strong>
+                <span>Bridgette Byrd O'Connor · OER Project</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.20_More_Than_Tribute_Foreign_Relations.html" data-source-card data-search="w8.20 more than tribute: foreign relations in early modern east asia orias, uc berkeley · orias, uc berkeley">
+              <span class="source-code">W8.20</span>
+              <span class="source-copy">
+                <strong>More than Tribute: Foreign Relations in Early Modern East Asia</strong>
+                <span>ORIAS, UC Berkeley · ORIAS, UC Berkeley</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.21_Uncovering_Economics_Foot_Binding.html" data-source-card data-search="w8.21 uncovering the economics of foot-binding peter reuell · harvard gazette">
+              <span class="source-code">W8.21</span>
+              <span class="source-copy">
+                <strong>Uncovering the economics of foot-binding</strong>
+                <span>Peter Reuell · Harvard Gazette</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.22_Memoriam_Erik_Zurcher_13_September.html" data-source-card data-search="w8.22 in memoriam: erik zürcher (13 september 1928 – 7 february 2008) jonathan a. silk · journal of the international association of buddhist studies">
+              <span class="source-code">W8.22</span>
+              <span class="source-copy">
+                <strong>In memoriam: Erik Zürcher (13 September 1928 – 7 February 2008)</strong>
+                <span>Jonathan A. Silk · Journal of the International Association of Buddhist Studies</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W8.23_Fragility_Peace_Song_Chinas_Northwestern.html" data-source-card data-search="w8.23 the fragility of peace: song china&#x27;s northwestern frontier and erosion of the chanyuan paradigm in the mid-eleventh century paul jakov smith · journal of chinese history">
+              <span class="source-code">W8.23</span>
+              <span class="source-copy">
+                <strong>The Fragility of Peace: Song China's Northwestern Frontier and Erosion of the Chanyuan Paradigm in the Mid-Eleventh Century</strong>
+                <span>Paul Jakov Smith · Journal of Chinese History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+    </div>
+        <p class="chapter-empty" hidden>No articles in this chapter match your search.</p>
+      </section>
+
+      <section class="chapter-section" id="chapter-9" data-chapter-section aria-labelledby="chapter-9-title">
+        <header class="chapter-heading">
+          <div class="chapter-number" aria-hidden="true">9</div>
+          <div>
+            <p>Chapter 9 · 600–1450</p>
+            <h2 id="chapter-9-title">The Worlds of Islam: Afro-Eurasian Connections</h2>
+          </div>
+          <span class="chapter-count">37 articles</span>
+        </header>
+        <div class="source-grid">
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.01_Islams_Invented_Golden_Age.html" data-source-card data-search="w9.1 islam&#x27;s invented golden age asad q. ahmed · opendemocracy">
+              <span class="source-code">W9.1</span>
+              <span class="source-copy">
+                <strong>Islam's invented Golden Age</strong>
+                <span>Asad Q. Ahmed · openDemocracy</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.02_Leila_Ahmed_Muslim_Women_Other.html" data-source-card data-search="w9.2 leila ahmed — muslim women and other misunderstandings leila ahmed and krista tippett · on being">
+              <span class="source-code">W9.2</span>
+              <span class="source-copy">
+                <strong>Leila Ahmed — Muslim Women and Other Misunderstandings</strong>
+                <span>Leila Ahmed and Krista Tippett · On Being</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.03_Women_Households_Hereafter_Quran_Patronage.html" data-source-card data-search="w9.3 women households and the hereafter in the qur&#x27;an: a patronage of piety | book launch karen bauer, feras hamza, and ziba mir-hosseini · the institute of ismaili studies">
+              <span class="source-code">W9.3</span>
+              <span class="source-copy">
+                <strong>Women Households and the Hereafter in the Qur'an: A Patronage of Piety | Book Launch</strong>
+                <span>Karen Bauer, Feras Hamza, and Ziba Mir-Hosseini · The Institute of Ismaili Studies</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.04_Discovery_Oldest_Quran_Fragments_Could.html" data-source-card data-search="w9.4 discovery of &#x27;oldest&#x27; qur&#x27;an fragments could resolve enigmatic history of holy text fozia bora · the conversation">
+              <span class="source-code">W9.4</span>
+              <span class="source-copy">
+                <strong>Discovery of 'oldest' Qur'an fragments could resolve enigmatic history of holy text</strong>
+                <span>Fozia Bora · The Conversation</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.05_INDIA_V_Political_Cultural_Relations.html" data-source-card data-search="w9.5 india v. political and cultural relations: medieval period to the 13th century clifford edmund bosworth · encyclopaedia iranica">
+              <span class="source-code">W9.5</span>
+              <span class="source-copy">
+                <strong>INDIA v. Political and Cultural Relations: Medieval Period to the 13th century</strong>
+                <span>Clifford Edmund Bosworth · Encyclopaedia Iranica</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.06_What_Do_We_Actually_Know.html" data-source-card data-search="w9.6 what do we actually know about mohammed? patricia crone · opendemocracy">
+              <span class="source-code">W9.6</span>
+              <span class="source-copy">
+                <strong>What do we actually know about Mohammed?</strong>
+                <span>Patricia Crone · openDemocracy</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.07_Beyond_Jihad_Conversation_Lamin_Sanneh.html" data-source-card data-search="w9.7 &#x27;beyond jihad&#x27;: a conversation with lamin sanneh mike cummings · yale macmillan center">
+              <span class="source-code">W9.7</span>
+              <span class="source-copy">
+                <strong>'Beyond Jihad': A conversation with Lamin Sanneh</strong>
+                <span>Mike Cummings · Yale MacMillan Center</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.08_Fred_Donner_Early_Islamic_Conquests.html" data-source-card data-search="w9.8 fred donner: the early islamic conquests fred m. donner · internet medieval sourcebook">
+              <span class="source-code">W9.8</span>
+              <span class="source-copy">
+                <strong>Fred Donner: The Early Islamic Conquests</strong>
+                <span>Fred M. Donner · Internet Medieval Sourcebook</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.09_Temple_Desecration_Pre_Modern_India.html" data-source-card data-search="w9.9 temple desecration in pre-modern india richard m. eaton · frontline">
+              <span class="source-code">W9.9</span>
+              <span class="source-copy">
+                <strong>Temple desecration in pre-modern India</strong>
+                <span>Richard M. Eaton · Frontline</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.10_Between_Clash_Civilizations_Convivencia.html" data-source-card data-search="w9.10 in between &#x27;clash of civilizations&#x27; and convivencia clay bonnyman evans · colorado arts &amp; sciences magazine">
+              <span class="source-code">W9.10</span>
+              <span class="source-copy">
+                <strong>In between 'clash of civilizations' and convivencia</strong>
+                <span>Clay Bonnyman Evans · Colorado Arts &amp; Sciences Magazine</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.11_Myth_Andalusian_Paradise.html" data-source-card data-search="w9.11 the myth of the andalusian paradise darío fernández-morera · the intercollegiate review">
+              <span class="source-code">W9.11</span>
+              <span class="source-copy">
+                <strong>The Myth of the Andalusian Paradise</strong>
+                <span>Darío Fernández-Morera · The Intercollegiate Review</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.12_Case_Study_16_Mansa_Musa.html" data-source-card data-search="w9.12 case study #16: mansa musa i of mali: gold, salt, and storytelling in medieval west africa charlie harris · global history of capitalism case studies">
+              <span class="source-code">W9.12</span>
+              <span class="source-copy">
+                <strong>Case Study #16: Mansa Musa I of Mali: Gold, Salt, and Storytelling in Medieval West Africa</strong>
+                <span>Charlie Harris · Global History of Capitalism Case Studies</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.13_Science_Islamic_WorldThe_Quest_Rapprochement.html" data-source-card data-search="w9.13 science and the islamic world—the quest for rapprochement pervez amirali hoodbhoy · physics today">
+              <span class="source-code">W9.13</span>
+              <span class="source-copy">
+                <strong>Science and the Islamic world—The quest for rapprochement</strong>
+                <span>Pervez Amirali Hoodbhoy · Physics Today</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.14_Were_Muslim_Arab_Conquerors_Seventh.html" data-source-card data-search="w9.14 were the muslim arab conquerors of the seventh-century middle east colonialists? robert g. hoyland · comparativ: zeitschrift für globalgeschichte und vergleichende gesellschaftsforschung">
+              <span class="source-code">W9.14</span>
+              <span class="source-copy">
+                <strong>Were the Muslim Arab Conquerors of the Seventh-Century Middle East Colonialists?</strong>
+                <span>Robert G. Hoyland · Comparativ: Zeitschrift für Globalgeschichte und vergleichende Gesellschaftsforschung</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.15_Downplayed_Story_Female_Scholars_Teachers.html" data-source-card data-search="w9.15 the (downplayed) story of female scholars, teachers and leaders in islam mohamad jebara · new lines magazine">
+              <span class="source-code">W9.15</span>
+              <span class="source-copy">
+                <strong>The (Downplayed) Story of Female Scholars, Teachers and Leaders in Islam</strong>
+                <span>Mohamad Jebara · New Lines Magazine</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.16_Best_Books_Ghana_Mali_Songhai.html" data-source-card data-search="w9.16 the best books on the ghana, mali and songhai african empires benedict king · five books">
+              <span class="source-code">W9.16</span>
+              <span class="source-copy">
+                <strong>The best books on The Ghana, Mali and Songhai African Empires</strong>
+                <span>Benedict King · Five Books</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.17_Islams_Origins.html" data-source-card data-search="w9.17 islam&#x27;s origins asher klein · the university of chicago magazine">
+              <span class="source-code">W9.17</span>
+              <span class="source-copy">
+                <strong>Islam's origins</strong>
+                <span>Asher Klein · The University of Chicago Magazine</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.18_Mahmud_Ghazni.html" data-source-card data-search="w9.18 mahmud of ghazni manas · manas">
+              <span class="source-code">W9.18</span>
+              <span class="source-copy">
+                <strong>Mahmud of Ghazni</strong>
+                <span>MANAS · MANAS</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.19_Culture_Time_Tolerance_Al_Andalus.html" data-source-card data-search="w9.19 culture in the time of tolerance: al-andalus as a model for our own time maría rosa menocal · yale law school open scholarship repository">
+              <span class="source-code">W9.19</span>
+              <span class="source-copy">
+                <strong>Culture in the Time of Tolerance: Al-Andalus as a Model for Our Own Time</strong>
+                <span>María Rosa Menocal · Yale Law School Open Scholarship Repository</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.20_Women_Muslim_History_Traditional_Perspectives.html" data-source-card data-search="w9.20 women in muslim history: traditional perspectives and new strategies fatima mernissi · teachmideast">
+              <span class="source-code">W9.20</span>
+              <span class="source-copy">
+                <strong>Women in Muslim History: Traditional Perspectives and New Strategies</strong>
+                <span>Fatima Mernissi · TeachMideast</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.21_Great_Mosque_Cordoba.html" data-source-card data-search="w9.21 the great mosque of córdoba shadieh mirmobiny · smarthistory">
+              <span class="source-code">W9.21</span>
+              <span class="source-copy">
+                <strong>The Great Mosque of Córdoba</strong>
+                <span>Shadieh Mirmobiny · Smarthistory</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.22_Conversion_Ii_Iranians_Islam.html" data-source-card data-search="w9.22 conversion ii. of iranians to islam elton l. daniel · encyclopaedia iranica">
+              <span class="source-code">W9.22</span>
+              <span class="source-copy">
+                <strong>Conversion ii. Of Iranians to Islam</strong>
+                <span>Elton L. Daniel · Encyclopaedia Iranica</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.23_Why_Arabic_World_Turned_Away.html" data-source-card data-search="w9.23 why the arabic world turned away from science hillel ofek · the new atlantis">
+              <span class="source-code">W9.23</span>
+              <span class="source-copy">
+                <strong>Why the Arabic World Turned Away from Science</strong>
+                <span>Hillel Ofek · The New Atlantis</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.24_Muhammad_Women.html" data-source-card data-search="w9.24 muhammad and women pbs, companion website to the documentary muhammad: legacy of a prophet · muhammad: legacy of a prophet (pbs)">
+              <span class="source-code">W9.24</span>
+              <span class="source-copy">
+                <strong>Muhammad and Women</strong>
+                <span>PBS, companion website to the documentary Muhammad: Legacy of a Prophet · Muhammad: Legacy of a Prophet (PBS)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.25_Myth_Myth_Andalusian_Paradise_Extreme.html" data-source-card data-search="w9.25 the myth of &#x27;the myth of the andalusian paradise&#x27;: the extreme right and the american revision of the history and historiography of medieval spain s. j. pearce · iberian connections">
+              <span class="source-code">W9.25</span>
+              <span class="source-copy">
+                <strong>The Myth of 'The Myth of the Andalusian Paradise': The Extreme Right and the American Revision of the History and Historiography of Medieval Spain</strong>
+                <span>S. J. Pearce · Iberian Connections</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.26_How_Arabic_Translations_Ancient_Greek.html" data-source-card data-search="w9.26 how arabic translations of ancient greek texts started a new scientific revolution josephine quinn · literary hub">
+              <span class="source-code">W9.26</span>
+              <span class="source-copy">
+                <strong>How Arabic Translations of Ancient Greek Texts Started a New Scientific Revolution</strong>
+                <span>Josephine Quinn · Literary Hub</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.27_Richard_Eaton_Desecration_Hindu_Temples.html" data-source-card data-search="w9.27 richard eaton on the desecration of hindu temples in india sudha ramachandran · the diplomat">
+              <span class="source-code">W9.27</span>
+              <span class="source-copy">
+                <strong>Richard Eaton on the Desecration of Hindu Temples in India</strong>
+                <span>Sudha Ramachandran · The Diplomat</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.28_Challenging_Record.html" data-source-card data-search="w9.28 challenging the record timothy reidy · princeton alumni weekly">
+              <span class="source-code">W9.28</span>
+              <span class="source-copy">
+                <strong>Challenging the record</strong>
+                <span>Timothy Reidy · Princeton Alumni Weekly</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.29_How_Did_Christian_Middle_East.html" data-source-card data-search="w9.29 how did the christian middle east become predominantly muslim? christian c. sahner · university of oxford arts blog">
+              <span class="source-code">W9.29</span>
+              <span class="source-copy">
+                <strong>How did the Christian Middle East become predominantly Muslim?</strong>
+                <span>Christian C. Sahner · University of Oxford Arts Blog</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.30_Islam_Spread_Through_Christian_World.html" data-source-card data-search="w9.30 islam spread through the christian world via the bedroom christian c. sahner · aeon">
+              <span class="source-code">W9.30</span>
+              <span class="source-copy">
+                <strong>Islam spread through the Christian world via the bedroom</strong>
+                <span>Christian C. Sahner · Aeon</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.31_George_Saliba_Islamic_Science_Making.html" data-source-card data-search="w9.31 george saliba on islamic science and the making of the european renaissance george saliba · rorotoko">
+              <span class="source-code">W9.31</span>
+              <span class="source-copy">
+                <strong>George Saliba on Islamic Science and the Making of the European Renaissance</strong>
+                <span>George Saliba · Rorotoko</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.32_Astronomy_Astrology_Medieval_Islamic_World.html" data-source-card data-search="w9.32 astronomy and astrology in the medieval islamic world marika sardar · heilbrunn timeline of art history">
+              <span class="source-code">W9.32</span>
+              <span class="source-copy">
+                <strong>Astronomy and Astrology in the Medieval Islamic World</strong>
+                <span>Marika Sardar · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.33_Reflections_Pandemics_Ancient_Modern.html" data-source-card data-search="w9.33 reflections: pandemics ancient and modern peter sarris · trinity college cambridge news">
+              <span class="source-code">W9.33</span>
+              <span class="source-copy">
+                <strong>Reflections: Pandemics ancient and modern</strong>
+                <span>Peter Sarris · Trinity College Cambridge News</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.34_Long_Teaching_Module_Women_Islamic.html" data-source-card data-search="w9.34 long teaching module: women in the islamic world, 600-1600 nancy stockdale and frances patchett · world history commons">
+              <span class="source-code">W9.34</span>
+              <span class="source-copy">
+                <strong>Long Teaching Module: Women in the Islamic World, 600-1600</strong>
+                <span>Nancy Stockdale and Frances Patchett · World History Commons</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.35_Somanatha_Mahmud.html" data-source-card data-search="w9.35 somanatha and mahmud romila thapar · frontline">
+              <span class="source-code">W9.35</span>
+              <span class="source-copy">
+                <strong>Somanatha and Mahmud</strong>
+                <span>Romila Thapar · Frontline</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.36_Introduction_Making_Indo_Islamic_World.html" data-source-card data-search="w9.36 introduction (the making of the indo-islamic world) andré wink · cambridge university press (book excerpt)">
+              <span class="source-code">W9.36</span>
+              <span class="source-copy">
+                <strong>Introduction (The Making of the Indo-Islamic World)</strong>
+                <span>André Wink · Cambridge University Press (book excerpt)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W9.37_Unsung_Guardians_True_Tradition.html" data-source-card data-search="w9.37 unsung guardians of the &#x27;true&#x27; tradition julia ley · qantara.de">
+              <span class="source-code">W9.37</span>
+              <span class="source-copy">
+                <strong>Unsung guardians of the 'true' tradition</strong>
+                <span>Julia Ley · Qantara.de</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+    </div>
+        <p class="chapter-empty" hidden>No articles in this chapter match your search.</p>
+      </section>
+
+      <section class="chapter-section" id="chapter-10" data-chapter-section aria-labelledby="chapter-10-title">
+        <header class="chapter-heading">
+          <div class="chapter-number" aria-hidden="true">10</div>
+          <div>
+            <p>Chapter 10 · 600–1450</p>
+            <h2 id="chapter-10-title">The Worlds of Christendom: Contraction, Expansion, and Division</h2>
+          </div>
+          <span class="chapter-count">45 articles</span>
+        </header>
+        <div class="source-grid">
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.01_Historiography_Construct_Feudalism_Medieval_Historian.html" data-source-card data-search="w10.1 the historiography of a construct: &#x27;feudalism&#x27; and the medieval historian richard abels · medievalists.net">
+              <span class="source-code">W10.1</span>
+              <span class="source-copy">
+                <strong>The Historiography of a Construct: 'Feudalism' and the Medieval Historian</strong>
+                <span>Richard Abels · Medievalists.net</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.02_Hagia_Sophia_Istanbul.html" data-source-card data-search="w10.2 hagia sophia, istanbul william allen · smarthistory">
+              <span class="source-code">W10.2</span>
+              <span class="source-copy">
+                <strong>Hagia Sophia, Istanbul</strong>
+                <span>William Allen · Smarthistory</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.03_Post_Pandemic_How_Years_After.html" data-source-card data-search="w10.3 post pandemic: how the years after the black death briefly became a &#x27;golden age&#x27; for medieval women caroline barron · history revealed">
+              <span class="source-code">W10.3</span>
+              <span class="source-copy">
+                <strong>Post pandemic: how the years after the Black Death briefly became a 'golden age' for medieval women</strong>
+                <span>Caroline Barron · History Revealed</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.04_Trade_End_Antiquity.html" data-source-card data-search="w10.4 trade and the end of antiquity johannes boehm and thomas chaney · cep discussion paper no. 2030">
+              <span class="source-code">W10.4</span>
+              <span class="source-copy">
+                <strong>Trade and the End of Antiquity</strong>
+                <span>Johannes Boehm and Thomas Chaney · CEP Discussion Paper No. 2030</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.05_Women_Medieval_Society.html" data-source-card data-search="w10.5 women in medieval society alixe bovey · discovering literature: medieval">
+              <span class="source-code">W10.5</span>
+              <span class="source-copy">
+                <strong>Women in medieval society</strong>
+                <span>Alixe Bovey · Discovering Literature: Medieval</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.06_Byzantium_Ca_3301453.html" data-source-card data-search="w10.6 byzantium (ca. 330–1453) sarah t. brooks · heilbrunn timeline of art history">
+              <span class="source-code">W10.6</span>
+              <span class="source-copy">
+                <strong>Byzantium (ca. 330–1453)</strong>
+                <span>Sarah T. Brooks · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.07_Icons_Iconoclasm_Byzantium.html" data-source-card data-search="w10.7 icons and iconoclasm in byzantium sarah t. brooks · heilbrunn timeline of art history">
+              <span class="source-code">W10.7</span>
+              <span class="source-copy">
+                <strong>Icons and Iconoclasm in Byzantium</strong>
+                <span>Sarah T. Brooks · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.08_Byzantine_State_Under_Justinian_I.html" data-source-card data-search="w10.8 the byzantine state under justinian i (justinian the great) sarah t. brooks · heilbrunn timeline of art history">
+              <span class="source-code">W10.8</span>
+              <span class="source-copy">
+                <strong>The Byzantine State under Justinian I (Justinian the Great)</strong>
+                <span>Sarah T. Brooks · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.09_Introduction_East_West_Early_Middle.html" data-source-card data-search="w10.9 introduction (east and west in the early middle ages) stefan esders and yitzhak hen · cambridge university press (book excerpt)">
+              <span class="source-code">W10.9</span>
+              <span class="source-copy">
+                <strong>Introduction (East and West in the Early Middle Ages)</strong>
+                <span>Stefan Esders and Yitzhak Hen · Cambridge University Press (book excerpt)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.10_San_Vitale_Justinian_Theodora_Mosaics.html" data-source-card data-search="w10.10 san vitale and the justinian and theodora mosaics allen farber · smarthistory">
+              <span class="source-code">W10.10</span>
+              <span class="source-copy">
+                <strong>San Vitale and the Justinian and Theodora Mosaics</strong>
+                <span>Allen Farber · Smarthistory</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.11_Byzantine_Iconoclasm_Triumph_Orthodoxy.html" data-source-card data-search="w10.11 byzantine iconoclasm and the triumph of orthodoxy evan freeman · smarthistory">
+              <span class="source-code">W10.11</span>
+              <span class="source-copy">
+                <strong>Byzantine Iconoclasm and the Triumph of Orthodoxy</strong>
+                <span>Evan Freeman · Smarthistory</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.12_DNA_Fall_Rome.html" data-source-card data-search="w10.12 dna and the fall of rome ken gewertz · harvard gazette">
+              <span class="source-code">W10.12</span>
+              <span class="source-copy">
+                <strong>DNA and the fall of Rome</strong>
+                <span>Ken Gewertz · Harvard Gazette</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.13_Introduction_Medieval_World_Class_9.html" data-source-card data-search="w10.13 introduction to the medieval world: class 9 paul halsall · internet history sourcebooks project">
+              <span class="source-code">W10.13</span>
+              <span class="source-copy">
+                <strong>Introduction to the Medieval World: Class 9</strong>
+                <span>Paul Halsall · Internet History Sourcebooks Project</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.14_Charlemagne_Minus_Mohammed.html" data-source-card data-search="w10.14 charlemagne minus mohammed? richard hodges · medievalists.net">
+              <span class="source-code">W10.14</span>
+              <span class="source-copy">
+                <strong>Charlemagne minus Mohammed?</strong>
+                <span>Richard Hodges · Medievalists.net</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.15_No_Black_Death_Did_Not.html" data-source-card data-search="w10.15 no, the black death did not create more jobs for women jane humphries · the conversation">
+              <span class="source-code">W10.15</span>
+              <span class="source-copy">
+                <strong>No, the Black Death did not create more jobs for women</strong>
+                <span>Jane Humphries · The Conversation</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.16_Some_Medieval_Accounts_Salah_Al.html" data-source-card data-search="w10.16 some medieval accounts of salah al-din&#x27;s recovery of jerusalem (al-quds) hadia dajani-shakeel · internet medieval sourcebook">
+              <span class="source-code">W10.16</span>
+              <span class="source-copy">
+                <strong>Some Medieval Accounts of Salah al-Din's Recovery of Jerusalem (Al-Quds)</strong>
+                <span>Hadia Dajani-Shakeel · Internet Medieval Sourcebook</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.17_Why_1054_Dating_Schism_Church.html" data-source-card data-search="w10.17 why 1054? dating the schism for the church of constantinople nick kamas · medieval studies research blog">
+              <span class="source-code">W10.17</span>
+              <span class="source-copy">
+                <strong>Why 1054? Dating the Schism for the Church of Constantinople</strong>
+                <span>Nick Kamas · Medieval Studies Research Blog</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.18_Legal_Roots_Economic_Underdevelopment_Middle.html" data-source-card data-search="w10.18 legal roots of economic underdevelopment in the middle east timur kuran · the european financial review">
+              <span class="source-code">W10.18</span>
+              <span class="source-copy">
+                <strong>Legal Roots of Economic Underdevelopment in the Middle East</strong>
+                <span>Timur Kuran · The European Financial Review</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.19_Did_Muslims_Forget_About_Crusades.html" data-source-card data-search="w10.19 did muslims forget about the crusades? michael lower · oupblog">
+              <span class="source-code">W10.19</span>
+              <span class="source-copy">
+                <strong>Did Muslims forget about the Crusades?</strong>
+                <span>Michael Lower · OUPblog</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.20_Western_University_Arab_Tradition_Secret.html" data-source-card data-search="w10.20 the western university and the arab tradition: a &#x27;secret&#x27; history jonathan lyons · nu-q occasional paper series">
+              <span class="source-code">W10.20</span>
+              <span class="source-copy">
+                <strong>The Western University and the Arab Tradition: A 'Secret' History</strong>
+                <span>Jonathan Lyons · NU-Q Occasional Paper Series</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.21_Converting_Khan_Christian_Missionaries_Mongol.html" data-source-card data-search="w10.21 converting the khan: christian missionaries and the mongol empire timothy may · world history connected">
+              <span class="source-code">W10.21</span>
+              <span class="source-copy">
+                <strong>Converting the Khan: Christian Missionaries and the Mongol Empire</strong>
+                <span>Timothy May · World History Connected</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.22_Crusades_10951291.html" data-source-card data-search="w10.22 the crusades (1095–1291) metropolitan museum of art, department of medieval art and the cloisters · heilbrunn timeline of art history">
+              <span class="source-code">W10.22</span>
+              <span class="source-copy">
+                <strong>The Crusades (1095–1291)</strong>
+                <span>Metropolitan Museum of Art, Department of Medieval Art and The Cloisters · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.23_How_Europe_Became_So_Rich.html" data-source-card data-search="w10.23 how europe became so rich joel mokyr · aeon">
+              <span class="source-code">W10.23</span>
+              <span class="source-copy">
+                <strong>How Europe became so rich</strong>
+                <span>Joel Mokyr · Aeon</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.24_Reasons_Going_First_Crusade_Checklist.html" data-source-card data-search="w10.24 reasons for going on the first crusade: a checklist steven muhlberger · medievalists.net">
+              <span class="source-code">W10.24</span>
+              <span class="source-copy">
+                <strong>Reasons for Going on the First Crusade: A Checklist</strong>
+                <span>Steven Muhlberger · Medievalists.net</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.25_1054_East_West_Schism.html" data-source-card data-search="w10.25 1054 the east-west schism george t. dennis · christian history">
+              <span class="source-code">W10.25</span>
+              <span class="source-copy">
+                <strong>1054 The East-West Schism</strong>
+                <span>George T. Dennis · Christian History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.26_Feudalism_Knights_Medieval_Europe.html" data-source-card data-search="w10.26 feudalism and knights in medieval europe michael norris · heilbrunn timeline of art history">
+              <span class="source-code">W10.26</span>
+              <span class="source-copy">
+                <strong>Feudalism and Knights in Medieval Europe</strong>
+                <span>Michael Norris · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.27_Lost_History_Christianity_Unveils_Eastern.html" data-source-card data-search="w10.27 &#x27;lost history of christianity&#x27; unveils eastern church empire penn state university, office of research news · penn state news">
+              <span class="source-code">W10.27</span>
+              <span class="source-copy">
+                <strong>'Lost History of Christianity' unveils Eastern church empire</strong>
+                <span>Penn State University, Office of Research news · Penn State News</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.28_Coin_Flows_End_Ancient_World.html" data-source-card data-search="w10.28 coin flows and the &#x27;end&#x27; of the ancient world david m. perry and matthew gabriele · modern medieval">
+              <span class="source-code">W10.28</span>
+              <span class="source-copy">
+                <strong>Coin Flows and the 'End' of the Ancient World</strong>
+                <span>David M. Perry and Matthew Gabriele · Modern Medieval</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.29_Medieval_F_Word.html" data-source-card data-search="w10.29 the medieval f word david m. perry and matthew gabriele · modern medieval">
+              <span class="source-code">W10.29</span>
+              <span class="source-copy">
+                <strong>The Medieval F Word</strong>
+                <span>David M. Perry and Matthew Gabriele · Modern Medieval</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.30_Firanj_Are_Coming_Again.html" data-source-card data-search="w10.30 the firanj are coming – again edward peters · fpri e-notes">
+              <span class="source-code">W10.30</span>
+              <span class="source-copy">
+                <strong>The Firanj Are Coming – Again</strong>
+                <span>Edward Peters · FPRI E-Notes</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.31_Mahomet_Et_Charlemagne.html" data-source-card data-search="w10.31 mahomet et charlemagne henri pirenne · revue belge de philologie et d&#x27;histoire">
+              <span class="source-code">W10.31</span>
+              <span class="source-copy">
+                <strong>Mahomet et Charlemagne</strong>
+                <span>Henri Pirenne · Revue belge de philologie et d'histoire</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.32_Walter_Scheidel_Escape_Rome.html" data-source-card data-search="w10.32 walter scheidel on escape from rome princeton university press · princeton university press ideas">
+              <span class="source-code">W10.32</span>
+              <span class="source-copy">
+                <strong>Walter Scheidel on Escape from Rome</strong>
+                <span>Princeton University Press · Princeton University Press Ideas</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.33_Rethinking_Crusades.html" data-source-card data-search="w10.33 rethinking the crusades jonathan riley-smith · first things">
+              <span class="source-code">W10.33</span>
+              <span class="source-copy">
+                <strong>Rethinking the Crusades</strong>
+                <span>Jonathan Riley-Smith · First Things</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.34_Conversation_Professor_Anthony_Kaldellis_Rise.html" data-source-card data-search="w10.34 a conversation with professor anthony kaldellis on the rise and fall of the roman empire &amp; the byzantine empire vikas shah · thought economics">
+              <span class="source-code">W10.34</span>
+              <span class="source-copy">
+                <strong>A Conversation with Professor Anthony Kaldellis on The Rise and Fall of the Roman Empire &amp; the Byzantine Empire</strong>
+                <span>Vikas Shah · Thought Economics</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.35_Carolingian_Art.html" data-source-card data-search="w10.35 carolingian art jean sorabella · heilbrunn timeline of art history">
+              <span class="source-code">W10.35</span>
+              <span class="source-copy">
+                <strong>Carolingian Art</strong>
+                <span>Jean Sorabella · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.36_Pilgrimage_Medieval_Europe.html" data-source-card data-search="w10.36 pilgrimage in medieval europe jean sorabella · heilbrunn timeline of art history">
+              <span class="source-code">W10.36</span>
+              <span class="source-copy">
+                <strong>Pilgrimage in Medieval Europe</strong>
+                <span>Jean Sorabella · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.37_Vikings_7801100.html" data-source-card data-search="w10.37 the vikings (780–1100) jean sorabella · heilbrunn timeline of art history">
+              <span class="source-code">W10.37</span>
+              <span class="source-copy">
+                <strong>The Vikings (780–1100)</strong>
+                <span>Jean Sorabella · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.38_Crusading_Into_Medieval_Baltic_Stanford.html" data-source-card data-search="w10.38 crusading into the medieval baltic: stanford humanities center q&amp;a with aleks pluskowski stanford humanities center · stanford humanities center">
+              <span class="source-code">W10.38</span>
+              <span class="source-copy">
+                <strong>Crusading into the medieval Baltic: Stanford Humanities Center Q&amp;A with Aleks Pluskowski</strong>
+                <span>Stanford Humanities Center · Stanford Humanities Center</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.39_Myth_Dark_Ages_Ignores_How.html" data-source-card data-search="w10.39 the myth of the &#x27;dark ages&#x27; ignores how classical traditions flourished around the world naoíse mac sweeney · smithsonian magazine">
+              <span class="source-code">W10.39</span>
+              <span class="source-copy">
+                <strong>The Myth of the 'Dark Ages' Ignores How Classical Traditions Flourished Around the World</strong>
+                <span>Naoíse Mac Sweeney · Smithsonian Magazine</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.40_Feudal_Revolution_After_All_Discussion.html" data-source-card data-search="w10.40 the &#x27;feudal revolution&#x27; after all? a discussion on four recent books lorenzo tabarrini · storicamente">
+              <span class="source-code">W10.40</span>
+              <span class="source-copy">
+                <strong>The 'Feudal Revolution' After All? A Discussion on Four Recent Books</strong>
+                <span>Lorenzo Tabarrini · Storicamente</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.41_Collections_Rome_Decline_Fall_Part.html" data-source-card data-search="w10.41 collections: rome: decline and fall? part i: words bret devereaux · a collection of unmitigated pedantry">
+              <span class="source-code">W10.41</span>
+              <span class="source-copy">
+                <strong>Collections: Rome: Decline and Fall? Part I: Words</strong>
+                <span>Bret Devereaux · A Collection of Unmitigated Pedantry</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.42_Collections_Rome_Decline_Fall_Part.html" data-source-card data-search="w10.42 collections: rome: decline and fall? part iii: things bret devereaux · a collection of unmitigated pedantry">
+              <span class="source-code">W10.42</span>
+              <span class="source-copy">
+                <strong>Collections: Rome: Decline and Fall? Part III: Things</strong>
+                <span>Bret Devereaux · A Collection of Unmitigated Pedantry</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.43_Fall_Rome.html" data-source-card data-search="w10.43 the fall of rome bryan ward-perkins · oupblog">
+              <span class="source-code">W10.43</span>
+              <span class="source-copy">
+                <strong>The Fall of Rome</strong>
+                <span>Bryan Ward-Perkins · OUPblog</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.44_Introduction_Reframing_Feudal_Revolution.html" data-source-card data-search="w10.44 introduction (reframing the feudal revolution) charles west · cambridge university press (book excerpt)">
+              <span class="source-code">W10.44</span>
+              <span class="source-copy">
+                <strong>Introduction (Reframing the Feudal Revolution)</strong>
+                <span>Charles West · Cambridge University Press (book excerpt)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W10.45_First_World_Orders_Were_Not.html" data-source-card data-search="w10.45 the first world orders were not european. they came from asia ayşe zarakol · aeon">
+              <span class="source-code">W10.45</span>
+              <span class="source-copy">
+                <strong>The first world orders were not European. They came from Asia</strong>
+                <span>Ayşe Zarakol · Aeon</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+    </div>
+        <p class="chapter-empty" hidden>No articles in this chapter match your search.</p>
+      </section>
+
+      <section class="chapter-section" id="chapter-11" data-chapter-section aria-labelledby="chapter-11-title">
+        <header class="chapter-heading">
+          <div class="chapter-number" aria-hidden="true">11</div>
+          <div>
+            <p>Chapter 11 · 1200–1450</p>
+            <h2 id="chapter-11-title">Pastoral Peoples on the Global Stage: The Mongol Moment</h2>
+          </div>
+          <span class="chapter-count">38 articles</span>
+        </header>
+        <div class="source-grid">
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.01_Women_Who_Ran_Genghis_Khans.html" data-source-card data-search="w11.1 the women who ran genghis khan&#x27;s empire anne f. broadbridge (interviewee) · atlas obscura">
+              <span class="source-code">W11.1</span>
+              <span class="source-copy">
+                <strong>The Women Who Ran Genghis Khan's Empire</strong>
+                <span>Anne F. Broadbridge (interviewee) · Atlas Obscura</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.02_Legacy_Genghis_Khan.html" data-source-card data-search="w11.2 the legacy of genghis khan qamar adamjee and stefano carboni · heilbrunn timeline of art history">
+              <span class="source-code">W11.2</span>
+              <span class="source-copy">
+                <strong>The Legacy of Genghis Khan</strong>
+                <span>Qamar Adamjee and Stefano Carboni · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.03_Chinggiss_Mastery_Organization_Military_Tactics.html" data-source-card data-search="w11.3 chinggis&#x27;s mastery of organization and military tactics asia for educators, columbia university · mongols in world history (asia for educators)">
+              <span class="source-code">W11.3</span>
+              <span class="source-copy">
+                <strong>Chinggis's Mastery of Organization and Military Tactics</strong>
+                <span>Asia for Educators, Columbia University · Mongols in World History (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.04_How_Small_Group_Mongols_Conquered.html" data-source-card data-search="w11.4 how a small group of mongols conquered such a vast domain asia for educators, columbia university · mongols in world history (asia for educators)">
+              <span class="source-code">W11.4</span>
+              <span class="source-copy">
+                <strong>How a Small Group of Mongols Conquered Such a Vast Domain</strong>
+                <span>Asia for Educators, Columbia University · Mongols in World History (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.05_Life_China_Under_Mongol_Rule.html" data-source-card data-search="w11.5 life in china under mongol rule: culture asia for educators, columbia university · mongols in world history (asia for educators)">
+              <span class="source-code">W11.5</span>
+              <span class="source-copy">
+                <strong>Life in China under Mongol Rule: Culture</strong>
+                <span>Asia for Educators, Columbia University · Mongols in World History (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.06_Mongol_Conquests_What_Led_Conquests.html" data-source-card data-search="w11.6 the mongol conquests: what led to the conquests? asia for educators, columbia university · mongols in world history (asia for educators)">
+              <span class="source-code">W11.6</span>
+              <span class="source-copy">
+                <strong>The Mongol Conquests: What Led to the Conquests?</strong>
+                <span>Asia for Educators, Columbia University · Mongols in World History (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.07_Mongols_China.html" data-source-card data-search="w11.7 the mongols in china asia for educators, columbia university · mongols in world history (asia for educators)">
+              <span class="source-code">W11.7</span>
+              <span class="source-copy">
+                <strong>The Mongols in China</strong>
+                <span>Asia for Educators, Columbia University · Mongols in World History (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.08_Mongols_Mark_Global_History.html" data-source-card data-search="w11.8 the mongols&#x27; mark on global history asia for educators, columbia university · mongols in world history (asia for educators)">
+              <span class="source-code">W11.8</span>
+              <span class="source-copy">
+                <strong>The Mongols' Mark on Global History</strong>
+                <span>Asia for Educators, Columbia University · Mongols in World History (Asia for Educators)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.09_Duel_Are_Empires_Always_Bad.html" data-source-card data-search="w11.9 the duel: are empires always bad? elleke boehmer and tom holland · prospect">
+              <span class="source-code">W11.9</span>
+              <span class="source-copy">
+                <strong>The duel: Are empires always bad?</strong>
+                <span>Elleke Boehmer and Tom Holland · Prospect</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.10_Some_Royal_Mongol_Ladies_Alaqa.html" data-source-card data-search="w11.10 some royal mongol ladies: alaqa-beki, ergene-qatun and others paul d. buell · world history connected">
+              <span class="source-code">W11.10</span>
+              <span class="source-copy">
+                <strong>Some Royal Mongol Ladies: Alaqa-beki, Ergene-Qatun and Others</strong>
+                <span>Paul D. Buell · World History Connected</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.11_Persistence_Empires.html" data-source-card data-search="w11.11 the persistence of empires jane burbank and frederick cooper · books &amp; ideas">
+              <span class="source-code">W11.11</span>
+              <span class="source-copy">
+                <strong>The Persistence of Empires</strong>
+                <span>Jane Burbank and Frederick Cooper · Books &amp; Ideas</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.12_Climate_Conquest_How_Did_Genghis.html" data-source-card data-search="w11.12 climate and conquest: how did genghis khan rise? columbia university, lamont-doherty earth observatory · columbia news">
+              <span class="source-code">W11.12</span>
+              <span class="source-copy">
+                <strong>Climate and Conquest: How Did Genghis Khan Rise?</strong>
+                <span>Columbia University, Lamont-Doherty Earth Observatory · Columbia News</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.13_How_Much_Maligned_Mongol_Horde.html" data-source-card data-search="w11.13 how the (much maligned) mongol horde helped create russian civilization marie favereau · quillette">
+              <span class="source-code">W11.13</span>
+              <span class="source-copy">
+                <strong>How the (Much Maligned) Mongol Horde Helped Create Russian Civilization</strong>
+                <span>Marie Favereau · Quillette</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.14_British_Imperialism_Revisited_Costs_Benefits.html" data-source-card data-search="w11.14 british imperialism revisited: the costs and benefits of &#x27;anglobalization&#x27; niall ferguson · historically speaking">
+              <span class="source-code">W11.14</span>
+              <span class="source-copy">
+                <strong>British Imperialism Revisited: The Costs and Benefits of 'Anglobalization'</strong>
+                <span>Niall Ferguson · Historically Speaking</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.15_New_Definition_Black_Death_Genetic.html" data-source-card data-search="w11.15 a new definition of the black death: genetic findings and historical interpretations monica h. green · de medio aevo">
+              <span class="source-code">W11.15</span>
+              <span class="source-copy">
+                <strong>A New Definition of the Black Death: Genetic Findings and Historical Interpretations</strong>
+                <span>Monica H. Green · De Medio Aevo</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.16_Note_Recent_Research_Term_Tatar.html" data-source-card data-search="w11.16 a note on recent research on the term the &quot;tatar yoke&quot; (tatarskoe igo) charles j. halperin · golden horde review (zolotoordynskoe obozrenie)">
+              <span class="source-code">W11.16</span>
+              <span class="source-copy">
+                <strong>A Note on Recent Research on the Term the "Tatar Yoke" (Tatarskoe igo)</strong>
+                <span>Charles J. Halperin · Golden Horde Review (Zolotoordynskoe obozrenie)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.17_GOLDEN_HORDE.html" data-source-card data-search="w11.17 golden horde peter jackson · encyclopaedia iranica">
+              <span class="source-code">W11.17</span>
+              <span class="source-copy">
+                <strong>GOLDEN HORDE</strong>
+                <span>Peter Jackson · Encyclopaedia Iranica</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.18_MONGOLS.html" data-source-card data-search="w11.18 mongols peter jackson · encyclopaedia iranica">
+              <span class="source-code">W11.18</span>
+              <span class="source-copy">
+                <strong>MONGOLS</strong>
+                <span>Peter Jackson · Encyclopaedia Iranica</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.19_Mongol_Empire_Rode_Wave_Mild.html" data-source-card data-search="w11.19 mongol empire rode wave of mild climate, says study kevin krajick · state of the planet">
+              <span class="source-code">W11.19</span>
+              <span class="source-copy">
+                <strong>Mongol Empire Rode Wave of Mild Climate, Says Study</strong>
+                <span>Kevin Krajick · State of the Planet</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.20_XIONGNU.html" data-source-card data-search="w11.20 xiongnu étienne de la vaissière · encyclopaedia iranica">
+              <span class="source-code">W11.20</span>
+              <span class="source-copy">
+                <strong>XIONGNU</strong>
+                <span>Étienne de la Vaissière · Encyclopaedia Iranica</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.21_Russia_History.html" data-source-card data-search="w11.21 russia - history library of congress, federal research division · russia: a country study">
+              <span class="source-code">W11.21</span>
+              <span class="source-copy">
+                <strong>Russia - History</strong>
+                <span>Library of Congress, Federal Research Division · Russia: A Country Study</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.22_Great_British_Empire_Debate.html" data-source-card data-search="w11.22 the great british empire debate kenan malik · the new york review of books">
+              <span class="source-code">W11.22</span>
+              <span class="source-copy">
+                <strong>The Great British Empire Debate</strong>
+                <span>Kenan Malik · The New York Review of Books</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.23_China_Versus_Barbarians_First_Century.html" data-source-card data-search="w11.23 china versus the barbarians: the first century of han–xiongnu relations jonathan markley · education about asia">
+              <span class="source-code">W11.23</span>
+              <span class="source-copy">
+                <strong>China versus the Barbarians: The First Century of Han–Xiongnu Relations</strong>
+                <span>Jonathan Markley · Education About Asia</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.24_Scourge_God_Visibility_Mongols_Russian.html" data-source-card data-search="w11.24 the scourge of god: the (in)visibility of mongols in russian history and memory katherine a. maximick · graduate history review">
+              <span class="source-code">W11.24</span>
+              <span class="source-copy">
+                <strong>The Scourge of God: The (in)Visibility of Mongols in Russian History and Memory</strong>
+                <span>Katherine A. Maximick · Graduate History Review</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.25_Yuan_Dynasty_12711368.html" data-source-card data-search="w11.25 yuan dynasty (1271–1368) metropolitan museum of art, department of asian art · heilbrunn timeline of art history">
+              <span class="source-code">W11.25</span>
+              <span class="source-copy">
+                <strong>Yuan Dynasty (1271–1368)</strong>
+                <span>Metropolitan Museum of Art, Department of Asian Art · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.26_Horse_Made_State.html" data-source-card data-search="w11.26 the horse made the state lhamsuren munkh-erdene · aeon">
+              <span class="source-code">W11.26</span>
+              <span class="source-copy">
+                <strong>The horse made the state</strong>
+                <span>Lhamsuren Munkh-Erdene · Aeon</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.27_JOVAYNI_ALA_AL_DIN.html" data-source-card data-search="w11.27 jovayni, ʿalāʾ-al-din george lane · encyclopaedia iranica">
+              <span class="source-code">W11.27</span>
+              <span class="source-copy">
+                <strong>JOVAYNI, ʿALĀʾ-AL-DIN</strong>
+                <span>George Lane · Encyclopaedia Iranica</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.28_Women_Modern_Mongolia.html" data-source-card data-search="w11.28 women in modern mongolia morris rossabi · asia society">
+              <span class="source-code">W11.28</span>
+              <span class="source-copy">
+                <strong>Women in Modern Mongolia</strong>
+                <span>Morris Rossabi · Asia Society</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.29_Climate_Driven_Introduction_Black_Death.html" data-source-card data-search="w11.29 climate-driven introduction of the black death and successive plague reintroductions into europe boris v. schmid, ulf büntgen, w. ryan easterday, christian ginzler, lars walløe, barbara bramanti, and nils chr. stenseth · proceedings of the national academy of sciences">
+              <span class="source-code">W11.29</span>
+              <span class="source-copy">
+                <strong>Climate-driven introduction of the Black Death and successive plague reintroductions into Europe</strong>
+                <span>Boris V. Schmid, Ulf Büntgen, W. Ryan Easterday, Christian Ginzler, Lars Walløe, Barbara Bramanti, and Nils Chr. Stenseth · Proceedings of the National Academy of Sciences</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.30_Xiongnu.html" data-source-card data-search="w11.30 the xiongnu silk road seattle, university of washington · silk road seattle">
+              <span class="source-code">W11.30</span>
+              <span class="source-copy">
+                <strong>The Xiongnu</strong>
+                <span>Silk Road Seattle, University of Washington · Silk Road Seattle</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.31_Black_Death_How_We_Solved.html" data-source-card data-search="w11.31 black death: how we solved the centuries-old mystery of its origins philip slavin · the conversation">
+              <span class="source-code">W11.31</span>
+              <span class="source-copy">
+                <strong>Black death: how we solved the centuries-old mystery of its origins</strong>
+                <span>Philip Slavin · The Conversation</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.32_Source_Black_Death_Fourteenth_Century.html" data-source-card data-search="w11.32 the source of the black death in fourteenth-century central eurasia maria a. spyrou, l. musralina, g. a. gnecchi ruscone, et al., philip slavin, and johannes krause · nature">
+              <span class="source-code">W11.32</span>
+              <span class="source-copy">
+                <strong>The source of the Black Death in fourteenth-century central Eurasia</strong>
+                <span>Maria A. Spyrou, L. Musralina, G. A. Gnecchi Ruscone, et al., Philip Slavin, and Johannes Krause · Nature</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.33_Mongols_Rus.html" data-source-card data-search="w11.33 the mongols in rus tufts university · ukraine: connected histories and vibrant cultures">
+              <span class="source-code">W11.33</span>
+              <span class="source-copy">
+                <strong>The Mongols in Rus</strong>
+                <span>Tufts University · Ukraine: Connected Histories and Vibrant Cultures</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.34_Mongols.html" data-source-card data-search="w11.34 the mongols daniel c. waugh · silk road seattle">
+              <span class="source-code">W11.34</span>
+              <span class="source-copy">
+                <strong>The Mongols</strong>
+                <span>Daniel C. Waugh · Silk Road Seattle</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.35_Mongols_Silk_Road_I.html" data-source-card data-search="w11.35 the mongols and the silk road, i daniel c. waugh · silk road seattle">
+              <span class="source-code">W11.35</span>
+              <span class="source-copy">
+                <strong>The Mongols and the Silk Road, I</strong>
+                <span>Daniel C. Waugh · Silk Road Seattle</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.36_Mongols_II_World_Marco_Polo.html" data-source-card data-search="w11.36 the mongols, ii: the world of marco polo and his heirs daniel c. waugh · silk road seattle">
+              <span class="source-code">W11.36</span>
+              <span class="source-copy">
+                <strong>The Mongols, II: The World of Marco Polo and His Heirs</strong>
+                <span>Daniel C. Waugh · Silk Road Seattle</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.37_Women_Who_Ruled_Mongol_Empire.html" data-source-card data-search="w11.37 the women who ruled the mongol empire jack weatherford · the globalist">
+              <span class="source-code">W11.37</span>
+              <span class="source-copy">
+                <strong>The Women Who Ruled the Mongol Empire</strong>
+                <span>Jack Weatherford · The Globalist</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W11.38_Art_Ilkhanid_Period_12561353.html" data-source-card data-search="w11.38 the art of the ilkhanid period (1256–1353) suzan yalman and linda komaroff · heilbrunn timeline of art history">
+              <span class="source-code">W11.38</span>
+              <span class="source-copy">
+                <strong>The Art of the Ilkhanid Period (1256–1353)</strong>
+                <span>Suzan Yalman and Linda Komaroff · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+    </div>
+        <p class="chapter-empty" hidden>No articles in this chapter match your search.</p>
+      </section>
+
+      <section class="chapter-section" id="chapter-12" data-chapter-section aria-labelledby="chapter-12-title">
+        <header class="chapter-heading">
+          <div class="chapter-number" aria-hidden="true">12</div>
+          <div>
+            <p>Chapter 12 · 1400–1500</p>
+            <h2 id="chapter-12-title">The Worlds of the Fifteenth Century</h2>
+          </div>
+          <span class="chapter-count">38 articles</span>
+        </header>
+        <div class="source-grid">
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.01_Nature_Modern_Thought.html" data-source-card data-search="w12.1 on the nature of modern thought stephen greenblatt (interviewee) · harvard gazette">
+              <span class="source-code">W12.1</span>
+              <span class="source-copy">
+                <strong>On the nature of modern thought</strong>
+                <span>Stephen Greenblatt (interviewee) · Harvard Gazette</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.02_Why_West_Colonies_Fossil_Fuels.html" data-source-card data-search="w12.2 why the west? colonies, fossil fuels and lessons from china kenneth pomeranz (interviewee) · cage podcast series">
+              <span class="source-code">W12.2</span>
+              <span class="source-copy">
+                <strong>Why the West? Colonies, fossil fuels and lessons from China</strong>
+                <span>Kenneth Pomeranz (interviewee) · CAGE podcast series</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.03_Disunity_Is_Strength.html" data-source-card data-search="w12.3 disunity is strength jared diamond · prospect">
+              <span class="source-code">W12.3</span>
+              <span class="source-copy">
+                <strong>Disunity is strength</strong>
+                <span>Jared Diamond · Prospect</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.04_Aztecs_Sacrificed_Humans_Repay_Gods.html" data-source-card data-search="w12.4 the aztecs sacrificed humans to repay gods, and other reasons joshua rapp learn · discover">
+              <span class="source-code">W12.4</span>
+              <span class="source-copy">
+                <strong>The Aztecs Sacrificed Humans to Repay Gods, and Other Reasons</strong>
+                <span>Joshua Rapp Learn · Discover</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.05_Gender_Religion_Gender_South_American.html" data-source-card data-search="w12.5 gender and religion: gender and south american religions susan fitzpatrick behrens · encyclopedia of religion (via encyclopedia.com)">
+              <span class="source-code">W12.5</span>
+              <span class="source-copy">
+                <strong>Gender and Religion: Gender and South American Religions</strong>
+                <span>Susan Fitzpatrick Behrens · Encyclopedia of Religion (via Encyclopedia.com)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.06_Contesting_Columbus.html" data-source-card data-search="w12.6 contesting columbus jeremy black · foreign policy research institute">
+              <span class="source-code">W12.6</span>
+              <span class="source-copy">
+                <strong>Contesting Columbus</strong>
+                <span>Jeremy Black · Foreign Policy Research Institute</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.07_How_Long_How_Great_Was.html" data-source-card data-search="w12.7 how long – and how great – was the twelfth century? philippa byrne · oxford medieval studies">
+              <span class="source-code">W12.7</span>
+              <span class="source-copy">
+                <strong>How long – and how great – was the twelfth century?</strong>
+                <span>Philippa Byrne · Oxford Medieval Studies</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.08_Global_Mission_Refused_Review_Literature.html" data-source-card data-search="w12.8 a global mission refused? a review of the literature of the end of the ming voyages william everdell · world history connected">
+              <span class="source-code">W12.8</span>
+              <span class="source-copy">
+                <strong>A Global Mission Refused? A Review of the Literature of the End of the Ming Voyages</strong>
+                <span>William Everdell · World History Connected</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.09_John_V_Murra_August_24.html" data-source-card data-search="w12.9 john v. murra, august 24, 1916 - october 16, 2006 jane fajans, frederic w. gleach, john henderson, and bernd lambert · cornell university faculty memorial statements">
+              <span class="source-code">W12.9</span>
+              <span class="source-copy">
+                <strong>John V. Murra, August 24, 1916 - October 16, 2006</strong>
+                <span>Jane Fajans, Frederic W. Gleach, John Henderson, and Bernd Lambert · Cornell University Faculty Memorial Statements</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.10_Ming_Voyages.html" data-source-card data-search="w12.10 the ming voyages sue gronewald · asia for educators">
+              <span class="source-code">W12.10</span>
+              <span class="source-copy">
+                <strong>The Ming Voyages</strong>
+                <span>Sue Gronewald · Asia for Educators</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.11_Cannibals_Kings_Exchange.html" data-source-card data-search="w12.11 &#x27;cannibals and kings&#x27;: an exchange marvin harris and marshall sahlins · the new york review of books">
+              <span class="source-code">W12.11</span>
+              <span class="source-copy">
+                <strong>'Cannibals and Kings': An Exchange</strong>
+                <span>Marvin Harris and Marshall Sahlins · The New York Review of Books</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.12_Compass_Sword.html" data-source-card data-search="w12.12 by compass and sword! resat kasaba · middle east report">
+              <span class="source-code">W12.12</span>
+              <span class="source-copy">
+                <strong>By Compass and Sword!</strong>
+                <span>Resat Kasaba · Middle East Report</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.13_It_Could_Have_Been_Very.html" data-source-card data-search="w12.13 &#x27;it could have been a very different history&#x27;: researchers are finally starting to pin down how many indigenous people were living in the americas when columbus arrived kristina killgrove · live science">
+              <span class="source-code">W12.13</span>
+              <span class="source-copy">
+                <strong>'It could have been a very different history': Researchers are finally starting to pin down how many Indigenous people were living in the Americas when Columbus arrived</strong>
+                <span>Kristina Killgrove · Live Science</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.14_Coatlicue.html" data-source-card data-search="w12.14 coatlicue lauren kilroy-ewbank · smarthistory">
+              <span class="source-code">W12.14</span>
+              <span class="source-copy">
+                <strong>Coatlicue</strong>
+                <span>Lauren Kilroy-Ewbank · Smarthistory</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.15_Earth_System_Impacts_European_Arrival.html" data-source-card data-search="w12.15 earth system impacts of the european arrival and great dying in the americas after 1492 alexander koch, chris brierley, mark m. maslin, and simon l. lewis · quaternary science reviews">
+              <span class="source-code">W12.15</span>
+              <span class="source-copy">
+                <strong>Earth system impacts of the European arrival and Great Dying in the Americas after 1492</strong>
+                <span>Alexander Koch, Chris Brierley, Mark M. Maslin, and Simon L. Lewis · Quaternary Science Reviews</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.16_Christopher_Columbus_Man_Myth.html" data-source-card data-search="w12.16 christopher columbus: man and myth library of congress · 1492: an ongoing voyage">
+              <span class="source-code">W12.16</span>
+              <span class="source-copy">
+                <strong>Christopher Columbus: Man and Myth</strong>
+                <span>Library of Congress · 1492: An Ongoing Voyage</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.17_Mediterranean_World.html" data-source-card data-search="w12.17 the mediterranean world library of congress · 1492: an ongoing voyage">
+              <span class="source-code">W12.17</span>
+              <span class="source-copy">
+                <strong>The Mediterranean World</strong>
+                <span>Library of Congress · 1492: An Ongoing Voyage</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.18_What_Came_Be_Called_America.html" data-source-card data-search="w12.18 what came to be called &quot;america&quot; library of congress · 1492: an ongoing voyage">
+              <span class="source-code">W12.18</span>
+              <span class="source-copy">
+                <strong>What Came To Be Called "America"</strong>
+                <span>Library of Congress · 1492: An Ongoing Voyage</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.19_1491_Search_Native_America.html" data-source-card data-search="w12.19 1491: in search of native america w. george lovell, henry f. dobyns, william m. denevan, william i. woods, and charles c. mann · journal of the southwest">
+              <span class="source-code">W12.19</span>
+              <span class="source-copy">
+                <strong>1491: In Search of Native America</strong>
+                <span>W. George Lovell, Henry F. Dobyns, William M. Denevan, William I. Woods, and Charles C. Mann · Journal of the Southwest</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.20_Venice_Islamic_World_8281797.html" data-source-card data-search="w12.20 venice and the islamic world, 828–1797 elizabeth marwell, trinita kennedy, and stefano carboni · heilbrunn timeline of art history">
+              <span class="source-code">W12.20</span>
+              <span class="source-copy">
+                <strong>Venice and the Islamic World, 828–1797</strong>
+                <span>Elizabeth Marwell, Trinita Kennedy, and Stefano Carboni · Heilbrunn Timeline of Art History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.21_Christopher_Columbus_Mariner.html" data-source-card data-search="w12.21 christopher columbus, mariner samuel eliot morison · american heritage">
+              <span class="source-code">W12.21</span>
+              <span class="source-copy">
+                <strong>Christopher Columbus, Mariner</strong>
+                <span>Samuel Eliot Morison · American Heritage</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.22_Turkish_Blockade_Mediterranean.html" data-source-card data-search="w12.22 the turkish blockade of the mediterranean museo galileo · fra mauro&#x27;s world map (museo galileo online exhibition)">
+              <span class="source-code">W12.22</span>
+              <span class="source-copy">
+                <strong>The Turkish Blockade of the Mediterranean</strong>
+                <span>Museo Galileo · Fra Mauro's World Map (Museo Galileo online exhibition)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.23_Great_Inka_Road_Engineering_Empire.html" data-source-card data-search="w12.23 the great inka road: engineering an empire national museum of the american indian, smithsonian institution · national museum of the american indian">
+              <span class="source-code">W12.23</span>
+              <span class="source-copy">
+                <strong>The Great Inka Road: Engineering an Empire</strong>
+                <span>National Museum of the American Indian, Smithsonian Institution · National Museum of the American Indian</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.24_Unlearning_Columbus_Day_Myths_Celebrating.html" data-source-card data-search="w12.24 unlearning columbus day myths: celebrating indigenous peoples&#x27; day national museum of the american indian, smithsonian institution · native knowledge 360°">
+              <span class="source-code">W12.24</span>
+              <span class="source-copy">
+                <strong>Unlearning Columbus Day Myths: Celebrating Indigenous Peoples' Day</strong>
+                <span>National Museum of the American Indian, Smithsonian Institution · Native Knowledge 360°</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.25_Haudenosaunee_Guide_Educators.html" data-source-card data-search="w12.25 haudenosaunee guide for educators national museum of the american indian, smithsonian institution, education office · national museum of the american indian">
+              <span class="source-code">W12.25</span>
+              <span class="source-copy">
+                <strong>Haudenosaunee Guide for Educators</strong>
+                <span>National Museum of the American Indian, Smithsonian Institution, Education Office · National Museum of the American Indian</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.26_Zheng_Hes_Voyages.html" data-source-card data-search="w12.26 zheng he&#x27;s voyages orias, university of california, berkeley · orias">
+              <span class="source-code">W12.26</span>
+              <span class="source-copy">
+                <strong>Zheng He's Voyages</strong>
+                <span>ORIAS, University of California, Berkeley · ORIAS</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.27_Ottoman_Empire_Spice_Routes_16th.html" data-source-card data-search="w12.27 ottoman empire and the spice routes in the 16th century salih özbaran · unesco silk roads programme knowledge bank">
+              <span class="source-code">W12.27</span>
+              <span class="source-copy">
+                <strong>Ottoman Empire and the Spice Routes in the 16th Century</strong>
+                <span>Salih Özbaran · UNESCO Silk Roads Programme knowledge bank</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.28_Mass_Murder_Religious_Homicide_Rethinking.html" data-source-card data-search="w12.28 mass murder or religious homicide? rethinking human sacrifice and interpersonal violence in aztec society caroline dodds pennock · historical social research">
+              <span class="source-code">W12.28</span>
+              <span class="source-copy">
+                <strong>Mass Murder or Religious Homicide? Rethinking Human Sacrifice and Interpersonal Violence in Aztec Society</strong>
+                <span>Caroline Dodds Pennock · Historical Social Research</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.29_China_Early_Modern_World_Shortcuts.html" data-source-card data-search="w12.29 china in the early modern world: shortcuts, myths and realities peter c. perdue · education about asia">
+              <span class="source-code">W12.29</span>
+              <span class="source-copy">
+                <strong>China in the Early Modern World: Shortcuts, Myths and Realities</strong>
+                <span>Peter C. Perdue · Education About Asia</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.30_Iroquois_Women_Then_Now.html" data-source-card data-search="w12.30 iroquois women, then and now martha champion randle · bureau of american ethnology bulletin 149 (symposium on local diversity in iroquois culture, no. 8)">
+              <span class="source-code">W12.30</span>
+              <span class="source-copy">
+                <strong>Iroquois Women, Then and Now</strong>
+                <span>Martha Champion Randle · Bureau of American Ethnology Bulletin 149 (Symposium on Local Diversity in Iroquois Culture, no. 8)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.31_Chapter_Six_Gunpowder_Empires_1300.html" data-source-card data-search="w12.31 chapter six: the gunpowder empires, 1300-1566 travis ritt · the history of the middle east">
+              <span class="source-code">W12.31</span>
+              <span class="source-copy">
+                <strong>Chapter Six: The Gunpowder Empires, 1300-1566</strong>
+                <span>Travis Ritt · The History of the Middle East</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.32_Cessation_Zheng_Hes_Voyages_Beginning.html" data-source-card data-search="w12.32 the cessation of zheng he&#x27;s voyages and the beginning of private sailings: fiscal competition between emperors and bureaucrats yiu siu · journal of chinese history">
+              <span class="source-code">W12.32</span>
+              <span class="source-copy">
+                <strong>The Cessation of Zheng He's Voyages and the Beginning of Private Sailings: Fiscal Competition between Emperors and Bureaucrats</strong>
+                <span>Yiu Siu · Journal of Chinese History</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.33_Christopher_Columbus.html" data-source-card data-search="w12.33 christopher columbus the mariners&#x27; museum and park · the ages of exploration">
+              <span class="source-code">W12.33</span>
+              <span class="source-copy">
+                <strong>Christopher Columbus</strong>
+                <span>The Mariners' Museum and Park · The Ages of Exploration</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.34_Feeding_Gods_Hundreds_Skulls_Reveal.html" data-source-card data-search="w12.34 feeding the gods: hundreds of skulls reveal massive scale of human sacrifice in aztec capital lizzie wade · unam global (originally science)">
+              <span class="source-code">W12.34</span>
+              <span class="source-copy">
+                <strong>Feeding the gods: Hundreds of skulls reveal massive scale of human sacrifice in Aztec capital</strong>
+                <span>Lizzie Wade · UNAM Global (originally Science)</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.35_Zheng_He_Voyages_Reassessment.html" data-source-card data-search="w12.35 the zheng he voyages: a reassessment geoff wade · ari working paper series">
+              <span class="source-code">W12.35</span>
+              <span class="source-copy">
+                <strong>The Zheng He Voyages: A Reassessment</strong>
+                <span>Geoff Wade · ARI Working Paper Series</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.36_How_Native_American_Women_Inspired.html" data-source-card data-search="w12.36 how native american women inspired the women&#x27;s rights movement sally roesch wagner · national park service">
+              <span class="source-code">W12.36</span>
+              <span class="source-copy">
+                <strong>How Native American Women Inspired the Women's Rights Movement</strong>
+                <span>Sally Roesch Wagner · National Park Service</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.37_Giraffe_Mythical_Qilin_Chinese_Art.html" data-source-card data-search="w12.37 the giraffe as the mythical qilin in chinese art: a painting and a rank badge in the metropolitan museum james c. y. watt · metropolitan museum journal">
+              <span class="source-code">W12.37</span>
+              <span class="source-copy">
+                <strong>The Giraffe as the Mythical Qilin in Chinese Art: A Painting and a Rank Badge in the Metropolitan Museum</strong>
+                <span>James C. Y. Watt · Metropolitan Museum Journal</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="source-card" href="https://www.thegarzaarchive.org/AP-World-History/Unit_3/Sources/Web_Articles/W12.38_Admiral_Zheng_Hes_Voyages_West.html" data-source-card data-search="w12.38 admiral zheng he&#x27;s voyages to the &#x27;west oceans&#x27; yang wei · education about asia">
+              <span class="source-code">W12.38</span>
+              <span class="source-copy">
+                <strong>Admiral Zheng He's Voyages to the 'West Oceans'</strong>
+                <span>Yang Wei · Education About Asia</span>
+              </span>
+              <span class="source-arrow" aria-hidden="true">↗</span>
+            </a>
+    </div>
+        <p class="chapter-empty" hidden>No articles in this chapter match your search.</p>
+      </section>
+
+
+    <footer class="page-footer">
+      <a class="back-top" href="#top">Back to top ↑</a>
+      <div>Unit 3 · Civilizations &amp; Encounters during the Third Wave Era · History B1 · Daniel Garza</div>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const input = document.getElementById('source-search');
+      const cards = [...document.querySelectorAll('[data-source-card]')];
+      const sections = [...document.querySelectorAll('[data-chapter-section]')];
+      const resultCount = document.getElementById('result-count');
+      const noResults = document.getElementById('no-results');
+
+      function normalize(value) {
+        return value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      }
+
+      function updateCatalog() {
+        const query = normalize(input.value.trim());
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+          const matches = !query || normalize(card.dataset.search).includes(query);
+          card.hidden = !matches;
+          if (matches) visibleCount += 1;
+        });
+
+        sections.forEach(section => {
+          const visibleInSection = section.querySelectorAll('[data-source-card]:not([hidden])').length;
+          section.querySelector('.chapter-empty').hidden = visibleInSection > 0;
+        });
+
+        resultCount.textContent = `${visibleCount} ${visibleCount === 1 ? 'article' : 'articles'}`;
+        noResults.hidden = visibleCount !== 0;
+      }
+
+      input.addEventListener('input', updateCatalog);
+      input.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && input.value) {
+          input.value = '';
+          updateCatalog();
+        }
+      });
+      updateCatalog();
+    })();
+</script>
+</body>
+</html>
